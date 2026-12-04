@@ -1,0 +1,3713 @@
+{
+  "exercises": [
+    {
+      "id": "ex-a1-tobe-1",
+      "cefrLevel": "A1",
+      "skill": "Grammar",
+      "topic": "Verbo To Be y Presentaciones",
+      "mode": "graded",
+      "kind": "fill-sentence",
+      "difficulty": 1,
+      "prerequisites": [],
+      "instruction": "Completa la presentación profesional con la forma correcta del verbo To Be:",
+      "content": "“Hello, my name is Valeria and I ____ a mechatronics engineer.”",
+      "options": [
+        "am",
+        "are",
+        "is"
+      ],
+      "answer": "am",
+      "acceptableAnswers": [
+        "am"
+      ],
+      "explanation": "Con el pronombre personal \"I\" (yo) siempre se utiliza \"am\" en presente simple.",
+      "commonMistakes": "Confundir \"I is\" o \"I are\" por transferencia literal del español.",
+      "grammarRule": "Verbo To Be: I am | You/We/They are | He/She/It is.",
+      "extraExamples": [
+        "I am responsible for Line 4.",
+        "I am in the automation lab."
+      ]
+    },
+    {
+      "id": "ex-a1-prep-1",
+      "cefrLevel": "A1",
+      "skill": "Writing",
+      "topic": "Preposiciones de Lugar",
+      "mode": "graded",
+      "kind": "translate",
+      "difficulty": 1,
+      "prerequisites": [
+        "ex-a1-tobe-1"
+      ],
+      "instruction": "Traduce al inglés: \"El multímetro está sobre la mesa.\"",
+      "content": "Escribe la oración completa en inglés:",
+      "answer": "The multimeter is on the table.",
+      "acceptableAnswers": [
+        "The multimeter is on the table.",
+        "The multimeter is on the table"
+      ],
+      "explanation": "Usamos \"on\" cuando un objeto está apoyado encima de una superficie horizontal.",
+      "commonMistakes": "Usar \"in the table\" (dentro) en lugar de \"on the table\" (sobre).",
+      "grammarRule": "Preposiciones de lugar: on (sobre superficie) vs. in (dentro de un espacio cerrado).",
+      "extraExamples": [
+        "The sensor is on the conveyor.",
+        "The manual is on the desk."
+      ]
+    },
+    {
+      "id": "ex-a1-order-1",
+      "cefrLevel": "A1",
+      "skill": "Writing",
+      "topic": "Orden Básico de la Oración",
+      "mode": "graded",
+      "kind": "order-words",
+      "difficulty": 1,
+      "prerequisites": [
+        "ex-a1-tobe-1"
+      ],
+      "instruction": "Ordena las palabras para formar una oración afirmativa correcta:",
+      "content": "Construye la oración:",
+      "words": [
+        "works",
+        "She",
+        "in",
+        "a",
+        "factory."
+      ],
+      "answer": "She works in a factory.",
+      "acceptableAnswers": [
+        "She works in a factory.",
+        "She works in a factory"
+      ],
+      "explanation": "En presente simple con \"She\", el verbo lleva \"-s\" (\"works\") y sigue el orden Sujeto + Verbo + Lugar.",
+      "commonMistakes": "Omitir la \"-s\" de tercera persona (\"She work\").",
+      "grammarRule": "Present Simple (3ª persona singular): He/She/It + verbo + -s.",
+      "extraExamples": [
+        "He checks the panel every day.",
+        "The motor runs smoothly."
+      ]
+    },
+    {
+      "id": "ex-a2-did-does-1",
+      "cefrLevel": "A2",
+      "skill": "Grammar",
+      "topic": "Auxiliares Did vs Does",
+      "mode": "graded",
+      "kind": "fill-sentence",
+      "difficulty": 2,
+      "prerequisites": [
+        "ex-a1-order-1"
+      ],
+      "instruction": "Elige el auxiliar correcto según el marcador temporal \"yesterday\":",
+      "content": "“____ the technician check the pressure sensor yesterday?”",
+      "options": [
+        "Did",
+        "Does",
+        "Do"
+      ],
+      "answer": "Did",
+      "acceptableAnswers": [
+        "Did"
+      ],
+      "explanation": "\"Yesterday\" indica pasado terminado; por eso usamos \"Did\" (pasado) y el verbo principal \"check\" queda en forma base.",
+      "commonMistakes": "Usar \"Does\" para preguntar sobre acciones pasadas o conjugar el verbo (\"Did checked\").",
+      "grammarRule": "Preguntas en Pasado Simple: Did + sujeto + verbo base (para todas las personas).",
+      "extraExamples": [
+        "Did you log the fault yesterday?",
+        "Does she inspect the line every morning?"
+      ]
+    },
+    {
+      "id": "ex-a2-did-does-2",
+      "cefrLevel": "A2",
+      "skill": "Grammar",
+      "topic": "Auxiliares Did vs Does",
+      "mode": "graded",
+      "kind": "fix-error",
+      "difficulty": 2,
+      "prerequisites": [
+        "ex-a2-did-does-1"
+      ],
+      "instruction": "Corrige el error de auxiliar y tiempo verbal en esta pregunta:",
+      "content": "“Does you restarted the PLC last night?”",
+      "answer": "Did you restart the PLC last night?",
+      "acceptableAnswers": [
+        "Did you restart the PLC last night?",
+        "Did you restart the PLC last night"
+      ],
+      "explanation": "\"Last night\" requiere el auxiliar pasado \"Did\" (no \"Does\"), y con \"Did\" el verbo debe ir en infinitivo sin -ed (\"restart\").",
+      "commonMistakes": "Combinar \"Did\" con verbo en pasado (\"Did you restarted\").",
+      "grammarRule": "Did + Sujeto + Verbo en forma base (sin -ed ni -s).",
+      "extraExamples": [
+        "Did you calibrate the valve last night?",
+        "Did the supplier send the invoice?"
+      ]
+    },
+    {
+      "id": "ex-a2-tech-vocab-1",
+      "cefrLevel": "A2",
+      "skill": "Vocabulary",
+      "topic": "Diagnóstico Técnico y PLC",
+      "mode": "graded",
+      "kind": "fill-word",
+      "difficulty": 2,
+      "prerequisites": [],
+      "instruction": "Escribe el verbo técnico que significa \"diagnosticar y resolver una falla\":",
+      "content": "“Before restarting Line 4, we need to t_o_b_e_h_o_t the optical sensor.”",
+      "answer": "troubleshoot",
+      "acceptableAnswers": [
+        "troubleshoot"
+      ],
+      "explanation": "\"Troubleshoot\" significa analizar paso a paso la causa raíz de una falla técnica hasta resolverla.",
+      "commonMistakes": "Confundir \"troubleshoot\" (diagnosticar) con \"damage\" (dañar).",
+      "grammarRule": "Estructura de propósito: \"need to + verbo base\".",
+      "extraExamples": [
+        "We troubleshoot pneumatic leaks every shift.",
+        "Can you troubleshoot this HMI alarm?"
+      ]
+    },
+    {
+      "id": "ex-a2-writing-email-1",
+      "cefrLevel": "A2",
+      "skill": "Writing",
+      "topic": "Correos Profesionales",
+      "mode": "graded",
+      "kind": "translate",
+      "difficulty": 2,
+      "prerequisites": [
+        "ex-a1-prep-1"
+      ],
+      "instruction": "Escribe en inglés: \"Adjunto encontrará el reporte técnico.\" (Se aceptan varias formas estándar)",
+      "content": "Redacta la oración de correo:",
+      "answer": "Please find attached the technical report.",
+      "acceptableAnswers": [
+        "Please find attached the technical report.",
+        "Please find attached the technical report",
+        "Attached you will find the technical report.",
+        "Attached you will find the technical report",
+        "I have attached the technical report.",
+        "I have attached the technical report"
+      ],
+      "explanation": "En correspondencia profesional se aceptan construcciones estándar como \"Please find attached...\" o \"Attached you will find...\".",
+      "commonMistakes": "Traducir literalmente \"Attached you meet...\" (meet es conocer personas, no encontrar documentos).",
+      "grammarRule": "Fórmulas fijas para adjuntos en correos laborales.",
+      "extraExamples": [
+        "Please find attached the wiring diagram.",
+        "I have attached the updated schedule."
+      ]
+    },
+    {
+      "id": "ex-a2-listen-1",
+      "cefrLevel": "A2",
+      "skill": "Listening",
+      "topic": "Instrucciones de Seguridad",
+      "mode": "graded",
+      "kind": "listen-type",
+      "difficulty": 2,
+      "prerequisites": [],
+      "instruction": "Escucha el audio TTS y escribe exactamente la instrucción:",
+      "audioText": "Please check the pressure valve before starting the motor.",
+      "content": "Reproduce el audio a velocidad normal o lenta (0.7x):",
+      "answer": "Please check the pressure valve before starting the motor.",
+      "acceptableAnswers": [
+        "Please check the pressure valve before starting the motor.",
+        "Please check the pressure valve before starting the motor"
+      ],
+      "explanation": "Después de la preposición \"before\", el verbo toma la terminación \"-ing\" (\"before starting\").",
+      "commonMistakes": "Escribir \"before start\" omitiendo el gerundio \"-ing\".",
+      "grammarRule": "Preposición (before/after) + Verbo en -ing.",
+      "extraExamples": [
+        "Verify voltage before opening the panel.",
+        "Log the code after resetting the alarm."
+      ]
+    },
+    {
+      "id": "ex-a2-shadow-practice",
+      "cefrLevel": "A2",
+      "skill": "Speaking",
+      "topic": "Pronunciación Guiada (Práctica Libre)",
+      "mode": "practice",
+      "kind": "shadowing",
+      "difficulty": 2,
+      "prerequisites": [],
+      "instruction": "Escucha el modelo y graba tu voz si tienes micrófono disponible para auto-compararte:",
+      "audioText": "I specialize in PLC troubleshooting and sensor integration.",
+      "content": "“I specialize in PLC troubleshooting and sensor integration.”",
+      "answer": "Auto-comparación auditiva (Sin calificación automática)",
+      "acceptableAnswers": [],
+      "explanation": "Esta actividad es de práctica libre: la aplicación no evalúa fonética automáticamente hasta integrar un motor local de reconocimiento de voz.",
+      "commonMistakes": "Pronunciar \"trouble\" como /tru-ble/ en lugar de /ˈtrʌb.əl/.",
+      "grammarRule": "Colocación profesional: \"specialize in + sustantivo\".",
+      "extraExamples": [
+        "I specialize in industrial automation.",
+        "We specialize in preventive maintenance."
+      ]
+    },
+    {
+      "id": "ex-b1-cond-1",
+      "cefrLevel": "B1",
+      "skill": "Grammar",
+      "topic": "First Conditional en Ingeniería",
+      "mode": "graded",
+      "kind": "fill-sentence",
+      "difficulty": 3,
+      "prerequisites": [
+        "ex-a2-did-does-2"
+      ],
+      "instruction": "Completa la condición técnica usando el First Conditional:",
+      "content": "“If the air pressure ____ below 5 bar, the pneumatic actuator will stop.”",
+      "options": [
+        "drops",
+        "will drop",
+        "dropped"
+      ],
+      "answer": "drops",
+      "acceptableAnswers": [
+        "drops"
+      ],
+      "explanation": "En la cláusula con \"If\" (condición real futura) usamos Present Simple (\"drops\"), mientras que \"will\" va en el resultado.",
+      "commonMistakes": "Usar \"will\" inmediatamente después de \"If\" (\"If the pressure will drop...\").",
+      "grammarRule": "First Conditional: If + Present Simple, Sujeto + will + verbo base.",
+      "extraExamples": [
+        "If the sensor fails, the PLC will trigger an alarm.",
+        "If we order today, the parts will arrive Friday."
+      ]
+    },
+    {
+      "id": "ex-b1-passive-1",
+      "cefrLevel": "B1",
+      "skill": "Writing",
+      "topic": "Voz Pasiva en Manuales Técnicos",
+      "mode": "graded",
+      "kind": "order-words",
+      "difficulty": 3,
+      "prerequisites": [
+        "ex-b1-cond-1"
+      ],
+      "instruction": "Ordena las palabras para redactar una especificación en voz pasiva:",
+      "content": "Construye la oración:",
+      "words": [
+        "calibrated",
+        "All",
+        "sensors",
+        "are",
+        "before",
+        "installation."
+      ],
+      "answer": "All sensors are calibrated before installation.",
+      "acceptableAnswers": [
+        "All sensors are calibrated before installation.",
+        "All sensors are calibrated before installation"
+      ],
+      "explanation": "La voz pasiva enfatiza el proceso técnico (\"All sensors are calibrated\") sin necesidad de mencionar quién lo realiza.",
+      "commonMistakes": "Olvidar el auxiliar \"are\" antes del participio (\"All sensors calibrated\").",
+      "grammarRule": "Voz Pasiva Presente: Sujeto plural + are + Participio Pasado.",
+      "extraExamples": [
+        "All valves are tested at high pressure.",
+        "Safety guards are inspected every week."
+      ]
+    },
+    {
+      "id": "ex-b2-diplomacy-1",
+      "cefrLevel": "B2",
+      "skill": "Speaking",
+      "topic": "Negociación y Diplomacia con Proveedores",
+      "mode": "graded",
+      "kind": "context-select",
+      "difficulty": 4,
+      "prerequisites": [
+        "ex-b1-passive-1"
+      ],
+      "instruction": "Elige la formulación más diplomática y profesional para reclamar un retraso a un proveedor extranjero:",
+      "content": "Contexto: Un envío crítico lleva 3 días de retraso y afecta la línea de ensamble.",
+      "options": [
+        "Could you provide an updated tracking status, as this delay is impacting our assembly schedule?",
+        "You are very late and this is unacceptable for our factory.",
+        "Send the parts now because we stop working."
+      ],
+      "answer": "Could you provide an updated tracking status, as this delay is impacting our assembly schedule?",
+      "acceptableAnswers": [
+        "Could you provide an updated tracking status, as this delay is impacting our assembly schedule?"
+      ],
+      "explanation": "El uso de \"Could you provide...\" junto con el conector causal \"as\" expone el impacto operativo con firmeza y cortesía ejecutiva.",
+      "commonMistakes": "Usar imperativos directos que resultan agresivos en negociaciones internacionales.",
+      "grammarRule": "Mitigación modal (\"Could you...\") + Cláusula causal formal (\"as + consecuencia\").",
+      "extraExamples": [
+        "Could you clarify the warranty terms, as we plan to scale production?",
+        "Would it be possible to expedite shipping?"
+      ]
+    },
+    {
+      "id": "ex-b2-open-1",
+      "cefrLevel": "B2",
+      "skill": "Writing",
+      "topic": "Síntesis Ejecutiva (Práctica Libre con Rúbrica)",
+      "mode": "practice",
+      "kind": "open-ended",
+      "difficulty": 4,
+      "prerequisites": [
+        "ex-b2-diplomacy-1"
+      ],
+      "instruction": "Redacta una propuesta breve (2–3 oraciones) para reducir tiempos muertos en planta:",
+      "content": "Describe qué acción preventiva propones y cuál sería su impacto esperado.",
+      "rubricCriteria": [
+        "¿Utilizaste un conector de causa o propósito (by + -ing, in order to, as a result)?",
+        "¿Empleaste vocabulario técnico preciso (downtime, preventive maintenance, sensor, diagnostic)?",
+        "¿Mantuviste concordancia verbal clara sin traducir palabra por palabra?"
+      ],
+      "sampleAnswer": "By implementing weekly diagnostic checks on our proximity sensors, we can detect wiring wear early. As a result, unplanned conveyor downtime will decrease significantly.",
+      "answer": "Autoevaluación guiada por rúbrica (Sin calificación automática)",
+      "acceptableAnswers": [],
+      "explanation": "Esta respuesta abierta aún no cuenta con evaluador lingüístico automático; compárala con la respuesta modelo y verifica cada criterio de la rúbrica.",
+      "commonMistakes": "Escribir oraciones excesivamente largas sin conectores lógicos.",
+      "grammarRule": "Estructura de impacto: By + gerundio (-ing), [sujeto] can/will + resultado.",
+      "extraExamples": [
+        "By standardizing spare-part kits, technicians can resolve faults faster."
+      ]
+    },
+    {
+      "id": "ex-c1-inversion-1",
+      "cefrLevel": "C1",
+      "skill": "Grammar",
+      "topic": "Inversión Negativa para Énfasis Ejecutivo",
+      "mode": "graded",
+      "kind": "order-words",
+      "difficulty": 5,
+      "prerequisites": [
+        "ex-b2-diplomacy-1"
+      ],
+      "instruction": "Ordena las palabras aplicando inversión formal después de \"Not only\":",
+      "content": "Construye la oración de nivel C1:",
+      "words": [
+        "did",
+        "Not only",
+        "the upgrade",
+        "reduce",
+        "costs,",
+        "but it also",
+        "boosted",
+        "output."
+      ],
+      "answer": "Not only did the upgrade reduce costs, but it also boosted output.",
+      "acceptableAnswers": [
+        "Not only did the upgrade reduce costs, but it also boosted output."
+      ],
+      "explanation": "Cuando \"Not only\" inicia la oración para dar énfasis formal, se invierte el auxiliar y el sujeto (\"did the upgrade reduce\").",
+      "commonMistakes": "Omitir el auxiliar invertido (\"Not only the upgrade reduced...\").",
+      "grammarRule": "Inversión C1: Not only + auxiliar (did/does/has) + sujeto + verbo base, but also...",
+      "extraExamples": [
+        "Not only did the team meet the deadline, but they also improved safety.",
+        "Rarely have we seen such consistent efficiency."
+      ]
+    },
+    {
+      "id": "ex-c2-nuance-1",
+      "cefrLevel": "C2",
+      "skill": "Vocabulary",
+      "topic": "Precisión Retórica y Matices Idiomáticos",
+      "mode": "graded",
+      "kind": "fill-sentence",
+      "difficulty": 6,
+      "prerequisites": [
+        "ex-c1-inversion-1"
+      ],
+      "instruction": "Selecciona la colocación de nivel C2 que mejor expresa una consecuencia inevitable en sistemas complejos:",
+      "content": "“Neglecting thermal calibration during high-load cycles is ____ to inviting catastrophic bearing failure.”",
+      "options": [
+        "tantamount",
+        "equivalent-like",
+        "similarly"
+      ],
+      "answer": "tantamount",
+      "acceptableAnswers": [
+        "tantamount"
+      ],
+      "explanation": "\"Be tantamount to + gerundio (-ing)\" es una estructura culta de nivel C2 que significa \"equivaler en la práctica a\".",
+      "commonMistakes": "Usar infinitivo en lugar de gerundio después de \"tantamount to\" (\"tantamount to invite\").",
+      "grammarRule": "Colocación C2: be tantamount to + sustantivo / gerundio (-ing).",
+      "extraExamples": [
+        "Bypassing safety interlocks is tantamount to halting certification.",
+        "Delaying firmware patches is tantamount to leaving the network exposed."
+      ]
+    },
+    {
+      "id": "a2-new-Routines-0",
+      "cefrLevel": "A2",
+      "skill": "Grammar",
+      "topic": "Presente simple y continuo",
+      "mode": "graded",
+      "kind": "fill-sentence",
+      "instruction": "Elige la opción correcta.",
+      "content": "She ____ the machine every morning.",
+      "options": [
+        "check",
+        "checking",
+        "checks"
+      ],
+      "answer": "checks",
+      "acceptableAnswers": [
+        "checks"
+      ],
+      "explanation": "Usa el presente simple para hábitos y el continuo para acciones en progreso.",
+      "grammarRule": "Subject + verb(s) / Subject + am/is/are + verb-ing",
+      "extraExamples": [
+        "She checks the machine every morning."
+      ]
+    },
+    {
+      "id": "a2-new-Routines-0-order",
+      "cefrLevel": "A2",
+      "skill": "Writing",
+      "topic": "Presente simple y continuo",
+      "mode": "graded",
+      "kind": "order-words",
+      "instruction": "Ordena la oración.",
+      "content": "Ella revisa la máquina cada mañana.",
+      "words": [
+        "She",
+        "checks",
+        "morning.",
+        "the",
+        "every",
+        "machine"
+      ],
+      "answer": "She checks the machine every morning.",
+      "acceptableAnswers": [
+        "She checks the machine every morning."
+      ],
+      "explanation": "Usa el presente simple para hábitos y el continuo para acciones en progreso.",
+      "grammarRule": "Subject + verb(s) / Subject + am/is/are + verb-ing",
+      "extraExamples": [
+        "She checks the machine every morning."
+      ]
+    },
+    {
+      "id": "a2-new-Routines-0-listen",
+      "cefrLevel": "A2",
+      "skill": "Listening",
+      "topic": "Presente simple y continuo",
+      "mode": "graded",
+      "kind": "listen-type",
+      "instruction": "Escucha y escribe lo que oyes.",
+      "content": "Escribe la oración completa.",
+      "audioText": "She checks the machine every morning.",
+      "answer": "She checks the machine every morning.",
+      "acceptableAnswers": [
+        "She checks the machine every morning."
+      ],
+      "explanation": "Compara con la transcripción.",
+      "extraExamples": [
+        "She checks the machine every morning."
+      ]
+    },
+    {
+      "id": "a2-new-Routines-1",
+      "cefrLevel": "A2",
+      "skill": "Grammar",
+      "topic": "Presente simple y continuo",
+      "mode": "graded",
+      "kind": "fill-sentence",
+      "instruction": "Elige la opción correcta.",
+      "content": "I ____ on a report right now.",
+      "options": [
+        "am working",
+        "worked",
+        "work"
+      ],
+      "answer": "am working",
+      "acceptableAnswers": [
+        "am working"
+      ],
+      "explanation": "Usa el presente simple para hábitos y el continuo para acciones en progreso.",
+      "grammarRule": "Subject + verb(s) / Subject + am/is/are + verb-ing",
+      "extraExamples": [
+        "I am working on a report right now."
+      ]
+    },
+    {
+      "id": "a2-new-Routines-1-order",
+      "cefrLevel": "A2",
+      "skill": "Writing",
+      "topic": "Presente simple y continuo",
+      "mode": "graded",
+      "kind": "order-words",
+      "instruction": "Ordena la oración.",
+      "content": "Estoy trabajando en un reporte ahora.",
+      "words": [
+        "am",
+        "right",
+        "now.",
+        "I",
+        "report",
+        "working",
+        "on",
+        "a"
+      ],
+      "answer": "I am working on a report right now.",
+      "acceptableAnswers": [
+        "I am working on a report right now."
+      ],
+      "explanation": "Usa el presente simple para hábitos y el continuo para acciones en progreso.",
+      "grammarRule": "Subject + verb(s) / Subject + am/is/are + verb-ing",
+      "extraExamples": [
+        "I am working on a report right now."
+      ]
+    },
+    {
+      "id": "a2-new-Routines-1-listen",
+      "cefrLevel": "A2",
+      "skill": "Listening",
+      "topic": "Presente simple y continuo",
+      "mode": "graded",
+      "kind": "listen-type",
+      "instruction": "Escucha y escribe lo que oyes.",
+      "content": "Escribe la oración completa.",
+      "audioText": "I am working on a report right now.",
+      "answer": "I am working on a report right now.",
+      "acceptableAnswers": [
+        "I am working on a report right now."
+      ],
+      "explanation": "Compara con la transcripción.",
+      "extraExamples": [
+        "I am working on a report right now."
+      ]
+    },
+    {
+      "id": "a2-new-Routines-2",
+      "cefrLevel": "A2",
+      "skill": "Grammar",
+      "topic": "Presente simple y continuo",
+      "mode": "graded",
+      "kind": "fill-sentence",
+      "instruction": "Elige la opción correcta.",
+      "content": "They usually ____ the bus.",
+      "options": [
+        "taking",
+        "takes",
+        "take"
+      ],
+      "answer": "take",
+      "acceptableAnswers": [
+        "take"
+      ],
+      "explanation": "Usa el presente simple para hábitos y el continuo para acciones en progreso.",
+      "grammarRule": "Subject + verb(s) / Subject + am/is/are + verb-ing",
+      "extraExamples": [
+        "They usually take the bus."
+      ]
+    },
+    {
+      "id": "a2-new-Routines-2-order",
+      "cefrLevel": "A2",
+      "skill": "Writing",
+      "topic": "Presente simple y continuo",
+      "mode": "graded",
+      "kind": "order-words",
+      "instruction": "Ordena la oración.",
+      "content": "Normalmente toman el autobús.",
+      "words": [
+        "usually",
+        "bus.",
+        "They",
+        "the",
+        "take"
+      ],
+      "answer": "They usually take the bus.",
+      "acceptableAnswers": [
+        "They usually take the bus."
+      ],
+      "explanation": "Usa el presente simple para hábitos y el continuo para acciones en progreso.",
+      "grammarRule": "Subject + verb(s) / Subject + am/is/are + verb-ing",
+      "extraExamples": [
+        "They usually take the bus."
+      ]
+    },
+    {
+      "id": "a2-new-Routines-2-listen",
+      "cefrLevel": "A2",
+      "skill": "Listening",
+      "topic": "Presente simple y continuo",
+      "mode": "graded",
+      "kind": "listen-type",
+      "instruction": "Escucha y escribe lo que oyes.",
+      "content": "Escribe la oración completa.",
+      "audioText": "They usually take the bus.",
+      "answer": "They usually take the bus.",
+      "acceptableAnswers": [
+        "They usually take the bus."
+      ],
+      "explanation": "Compara con la transcripción.",
+      "extraExamples": [
+        "They usually take the bus."
+      ]
+    },
+    {
+      "id": "a2-new-Routines-3",
+      "cefrLevel": "A2",
+      "skill": "Grammar",
+      "topic": "Presente simple y continuo",
+      "mode": "graded",
+      "kind": "fill-sentence",
+      "instruction": "Elige la opción correcta.",
+      "content": "He ____ the manual at the moment.",
+      "options": [
+        "reads",
+        "is reading",
+        "readed"
+      ],
+      "answer": "is reading",
+      "acceptableAnswers": [
+        "is reading"
+      ],
+      "explanation": "Usa el presente simple para hábitos y el continuo para acciones en progreso.",
+      "grammarRule": "Subject + verb(s) / Subject + am/is/are + verb-ing",
+      "extraExamples": [
+        "He is reading the manual at the moment."
+      ]
+    },
+    {
+      "id": "a2-new-Routines-3-order",
+      "cefrLevel": "A2",
+      "skill": "Writing",
+      "topic": "Presente simple y continuo",
+      "mode": "graded",
+      "kind": "order-words",
+      "instruction": "Ordena la oración.",
+      "content": "Está leyendo el manual en este momento.",
+      "words": [
+        "the",
+        "is",
+        "reading",
+        "manual",
+        "the",
+        "moment.",
+        "at",
+        "He"
+      ],
+      "answer": "He is reading the manual at the moment.",
+      "acceptableAnswers": [
+        "He is reading the manual at the moment."
+      ],
+      "explanation": "Usa el presente simple para hábitos y el continuo para acciones en progreso.",
+      "grammarRule": "Subject + verb(s) / Subject + am/is/are + verb-ing",
+      "extraExamples": [
+        "He is reading the manual at the moment."
+      ]
+    },
+    {
+      "id": "a2-new-Routines-3-listen",
+      "cefrLevel": "A2",
+      "skill": "Listening",
+      "topic": "Presente simple y continuo",
+      "mode": "graded",
+      "kind": "listen-type",
+      "instruction": "Escucha y escribe lo que oyes.",
+      "content": "Escribe la oración completa.",
+      "audioText": "He is reading the manual at the moment.",
+      "answer": "He is reading the manual at the moment.",
+      "acceptableAnswers": [
+        "He is reading the manual at the moment."
+      ],
+      "explanation": "Compara con la transcripción.",
+      "extraExamples": [
+        "He is reading the manual at the moment."
+      ]
+    },
+    {
+      "id": "a2-new-Routines-4",
+      "cefrLevel": "A2",
+      "skill": "Grammar",
+      "topic": "Presente simple y continuo",
+      "mode": "graded",
+      "kind": "fill-sentence",
+      "instruction": "Elige la opción correcta.",
+      "content": "We ____ work at seven every day.",
+      "options": [
+        "starts",
+        "starting",
+        "start"
+      ],
+      "answer": "start",
+      "acceptableAnswers": [
+        "start"
+      ],
+      "explanation": "Usa el presente simple para hábitos y el continuo para acciones en progreso.",
+      "grammarRule": "Subject + verb(s) / Subject + am/is/are + verb-ing",
+      "extraExamples": [
+        "We start work at seven every day."
+      ]
+    },
+    {
+      "id": "a2-new-Routines-4-order",
+      "cefrLevel": "A2",
+      "skill": "Writing",
+      "topic": "Presente simple y continuo",
+      "mode": "graded",
+      "kind": "order-words",
+      "instruction": "Ordena la oración.",
+      "content": "Empezamos a trabajar a las siete todos los días.",
+      "words": [
+        "start",
+        "work",
+        "seven",
+        "day.",
+        "at",
+        "every",
+        "We"
+      ],
+      "answer": "We start work at seven every day.",
+      "acceptableAnswers": [
+        "We start work at seven every day."
+      ],
+      "explanation": "Usa el presente simple para hábitos y el continuo para acciones en progreso.",
+      "grammarRule": "Subject + verb(s) / Subject + am/is/are + verb-ing",
+      "extraExamples": [
+        "We start work at seven every day."
+      ]
+    },
+    {
+      "id": "a2-new-Routines-4-listen",
+      "cefrLevel": "A2",
+      "skill": "Listening",
+      "topic": "Presente simple y continuo",
+      "mode": "graded",
+      "kind": "listen-type",
+      "instruction": "Escucha y escribe lo que oyes.",
+      "content": "Escribe la oración completa.",
+      "audioText": "We start work at seven every day.",
+      "answer": "We start work at seven every day.",
+      "acceptableAnswers": [
+        "We start work at seven every day."
+      ],
+      "explanation": "Compara con la transcripción.",
+      "extraExamples": [
+        "We start work at seven every day."
+      ]
+    },
+    {
+      "id": "a2-new-Routines-5",
+      "cefrLevel": "A2",
+      "skill": "Grammar",
+      "topic": "Presente simple y continuo",
+      "mode": "graded",
+      "kind": "fill-sentence",
+      "instruction": "Elige la opción correcta.",
+      "content": "The students ____ now.",
+      "options": [
+        "studies",
+        "studyed",
+        "are studying"
+      ],
+      "answer": "are studying",
+      "acceptableAnswers": [
+        "are studying"
+      ],
+      "explanation": "Usa el presente simple para hábitos y el continuo para acciones en progreso.",
+      "grammarRule": "Subject + verb(s) / Subject + am/is/are + verb-ing",
+      "extraExamples": [
+        "The students are studying now."
+      ]
+    },
+    {
+      "id": "a2-new-Routines-6",
+      "cefrLevel": "A2",
+      "skill": "Grammar",
+      "topic": "Presente simple y continuo",
+      "mode": "graded",
+      "kind": "fill-sentence",
+      "instruction": "Elige la opción correcta.",
+      "content": "My sister ____ dinner on Sundays.",
+      "options": [
+        "cook",
+        "cooks",
+        "cooking"
+      ],
+      "answer": "cooks",
+      "acceptableAnswers": [
+        "cooks"
+      ],
+      "explanation": "Usa el presente simple para hábitos y el continuo para acciones en progreso.",
+      "grammarRule": "Subject + verb(s) / Subject + am/is/are + verb-ing",
+      "extraExamples": [
+        "My sister cooks dinner on Sundays."
+      ]
+    },
+    {
+      "id": "a2-new-Routines-7",
+      "cefrLevel": "A2",
+      "skill": "Grammar",
+      "topic": "Presente simple y continuo",
+      "mode": "graded",
+      "kind": "fill-sentence",
+      "instruction": "Elige la opción correcta.",
+      "content": "Look! The motor ____.",
+      "options": [
+        "moved",
+        "move",
+        "is moving"
+      ],
+      "answer": "is moving",
+      "acceptableAnswers": [
+        "is moving"
+      ],
+      "explanation": "Usa el presente simple para hábitos y el continuo para acciones en progreso.",
+      "grammarRule": "Subject + verb(s) / Subject + am/is/are + verb-ing",
+      "extraExamples": [
+        "Look! The motor is moving."
+      ]
+    },
+    {
+      "id": "a2-new-Past-0",
+      "cefrLevel": "A2",
+      "skill": "Grammar",
+      "topic": "Pasado simple",
+      "mode": "graded",
+      "kind": "fill-sentence",
+      "instruction": "Elige la opción correcta.",
+      "content": "We ____ our family last weekend.",
+      "options": [
+        "visit",
+        "visited",
+        "visits"
+      ],
+      "answer": "visited",
+      "acceptableAnswers": [
+        "visited"
+      ],
+      "explanation": "Usa el pasado simple para hechos terminados; después de did, usa el verbo base.",
+      "grammarRule": "Subject + past verb / Did + subject + base verb?",
+      "extraExamples": [
+        "We visited our family last weekend."
+      ]
+    },
+    {
+      "id": "a2-new-Past-0-order",
+      "cefrLevel": "A2",
+      "skill": "Writing",
+      "topic": "Pasado simple",
+      "mode": "graded",
+      "kind": "order-words",
+      "instruction": "Ordena la oración.",
+      "content": "Visitamos a nuestra familia el fin de semana pasado.",
+      "words": [
+        "We",
+        "visited",
+        "weekend.",
+        "last",
+        "our",
+        "family"
+      ],
+      "answer": "We visited our family last weekend.",
+      "acceptableAnswers": [
+        "We visited our family last weekend."
+      ],
+      "explanation": "Usa el pasado simple para hechos terminados; después de did, usa el verbo base.",
+      "grammarRule": "Subject + past verb / Did + subject + base verb?",
+      "extraExamples": [
+        "We visited our family last weekend."
+      ]
+    },
+    {
+      "id": "a2-new-Past-0-listen",
+      "cefrLevel": "A2",
+      "skill": "Listening",
+      "topic": "Pasado simple",
+      "mode": "graded",
+      "kind": "listen-type",
+      "instruction": "Escucha y escribe lo que oyes.",
+      "content": "Escribe la oración completa.",
+      "audioText": "We visited our family last weekend.",
+      "answer": "We visited our family last weekend.",
+      "acceptableAnswers": [
+        "We visited our family last weekend."
+      ],
+      "explanation": "Compara con la transcripción.",
+      "extraExamples": [
+        "We visited our family last weekend."
+      ]
+    },
+    {
+      "id": "a2-new-Past-1",
+      "cefrLevel": "A2",
+      "skill": "Grammar",
+      "topic": "Pasado simple",
+      "mode": "graded",
+      "kind": "fill-sentence",
+      "instruction": "Elige la opción correcta.",
+      "content": "Did you ____ the error yesterday?",
+      "options": [
+        "seen",
+        "saw",
+        "see"
+      ],
+      "answer": "see",
+      "acceptableAnswers": [
+        "see"
+      ],
+      "explanation": "Usa el pasado simple para hechos terminados; después de did, usa el verbo base.",
+      "grammarRule": "Subject + past verb / Did + subject + base verb?",
+      "extraExamples": [
+        "Did you see the error yesterday?"
+      ]
+    },
+    {
+      "id": "a2-new-Past-1-order",
+      "cefrLevel": "A2",
+      "skill": "Writing",
+      "topic": "Pasado simple",
+      "mode": "graded",
+      "kind": "order-words",
+      "instruction": "Ordena la oración.",
+      "content": "¿Viste el error ayer?",
+      "words": [
+        "Did",
+        "you",
+        "error",
+        "yesterday?",
+        "the",
+        "see"
+      ],
+      "answer": "Did you see the error yesterday?",
+      "acceptableAnswers": [
+        "Did you see the error yesterday?"
+      ],
+      "explanation": "Usa el pasado simple para hechos terminados; después de did, usa el verbo base.",
+      "grammarRule": "Subject + past verb / Did + subject + base verb?",
+      "extraExamples": [
+        "Did you see the error yesterday?"
+      ]
+    },
+    {
+      "id": "a2-new-Past-1-listen",
+      "cefrLevel": "A2",
+      "skill": "Listening",
+      "topic": "Pasado simple",
+      "mode": "graded",
+      "kind": "listen-type",
+      "instruction": "Escucha y escribe lo que oyes.",
+      "content": "Escribe la oración completa.",
+      "audioText": "Did you see the error yesterday?",
+      "answer": "Did you see the error yesterday?",
+      "acceptableAnswers": [
+        "Did you see the error yesterday?"
+      ],
+      "explanation": "Compara con la transcripción.",
+      "extraExamples": [
+        "Did you see the error yesterday?"
+      ]
+    },
+    {
+      "id": "a2-new-Past-2",
+      "cefrLevel": "A2",
+      "skill": "Grammar",
+      "topic": "Pasado simple",
+      "mode": "graded",
+      "kind": "fill-sentence",
+      "instruction": "Elige la opción correcta.",
+      "content": "I ____ a new notebook yesterday.",
+      "options": [
+        "buyed",
+        "bought",
+        "buy"
+      ],
+      "answer": "bought",
+      "acceptableAnswers": [
+        "bought"
+      ],
+      "explanation": "Usa el pasado simple para hechos terminados; después de did, usa el verbo base.",
+      "grammarRule": "Subject + past verb / Did + subject + base verb?",
+      "extraExamples": [
+        "I bought a new notebook yesterday."
+      ]
+    },
+    {
+      "id": "a2-new-Past-2-order",
+      "cefrLevel": "A2",
+      "skill": "Writing",
+      "topic": "Pasado simple",
+      "mode": "graded",
+      "kind": "order-words",
+      "instruction": "Ordena la oración.",
+      "content": "Compré un cuaderno nuevo ayer.",
+      "words": [
+        "notebook",
+        "I",
+        "bought",
+        "yesterday.",
+        "a",
+        "new"
+      ],
+      "answer": "I bought a new notebook yesterday.",
+      "acceptableAnswers": [
+        "I bought a new notebook yesterday."
+      ],
+      "explanation": "Usa el pasado simple para hechos terminados; después de did, usa el verbo base.",
+      "grammarRule": "Subject + past verb / Did + subject + base verb?",
+      "extraExamples": [
+        "I bought a new notebook yesterday."
+      ]
+    },
+    {
+      "id": "a2-new-Past-2-listen",
+      "cefrLevel": "A2",
+      "skill": "Listening",
+      "topic": "Pasado simple",
+      "mode": "graded",
+      "kind": "listen-type",
+      "instruction": "Escucha y escribe lo que oyes.",
+      "content": "Escribe la oración completa.",
+      "audioText": "I bought a new notebook yesterday.",
+      "answer": "I bought a new notebook yesterday.",
+      "acceptableAnswers": [
+        "I bought a new notebook yesterday."
+      ],
+      "explanation": "Compara con la transcripción.",
+      "extraExamples": [
+        "I bought a new notebook yesterday."
+      ]
+    },
+    {
+      "id": "a2-new-Past-3",
+      "cefrLevel": "A2",
+      "skill": "Grammar",
+      "topic": "Pasado simple",
+      "mode": "graded",
+      "kind": "fill-sentence",
+      "instruction": "Elige la opción correcta.",
+      "content": "She did not ____ the report.",
+      "options": [
+        "finish",
+        "finished",
+        "finishes"
+      ],
+      "answer": "finish",
+      "acceptableAnswers": [
+        "finish"
+      ],
+      "explanation": "Usa el pasado simple para hechos terminados; después de did, usa el verbo base.",
+      "grammarRule": "Subject + past verb / Did + subject + base verb?",
+      "extraExamples": [
+        "She did not finish the report."
+      ]
+    },
+    {
+      "id": "a2-new-Past-3-order",
+      "cefrLevel": "A2",
+      "skill": "Writing",
+      "topic": "Pasado simple",
+      "mode": "graded",
+      "kind": "order-words",
+      "instruction": "Ordena la oración.",
+      "content": "Ella no terminó el reporte.",
+      "words": [
+        "finish",
+        "report.",
+        "the",
+        "She",
+        "not",
+        "did"
+      ],
+      "answer": "She did not finish the report.",
+      "acceptableAnswers": [
+        "She did not finish the report."
+      ],
+      "explanation": "Usa el pasado simple para hechos terminados; después de did, usa el verbo base.",
+      "grammarRule": "Subject + past verb / Did + subject + base verb?",
+      "extraExamples": [
+        "She did not finish the report."
+      ]
+    },
+    {
+      "id": "a2-new-Past-3-listen",
+      "cefrLevel": "A2",
+      "skill": "Listening",
+      "topic": "Pasado simple",
+      "mode": "graded",
+      "kind": "listen-type",
+      "instruction": "Escucha y escribe lo que oyes.",
+      "content": "Escribe la oración completa.",
+      "audioText": "She did not finish the report.",
+      "answer": "She did not finish the report.",
+      "acceptableAnswers": [
+        "She did not finish the report."
+      ],
+      "explanation": "Compara con la transcripción.",
+      "extraExamples": [
+        "She did not finish the report."
+      ]
+    },
+    {
+      "id": "a2-new-Past-4",
+      "cefrLevel": "A2",
+      "skill": "Grammar",
+      "topic": "Pasado simple",
+      "mode": "graded",
+      "kind": "fill-sentence",
+      "instruction": "Elige la opción correcta.",
+      "content": "They ____ to the store on Monday.",
+      "options": [
+        "goed",
+        "went",
+        "go"
+      ],
+      "answer": "went",
+      "acceptableAnswers": [
+        "went"
+      ],
+      "explanation": "Usa el pasado simple para hechos terminados; después de did, usa el verbo base.",
+      "grammarRule": "Subject + past verb / Did + subject + base verb?",
+      "extraExamples": [
+        "They went to the store on Monday."
+      ]
+    },
+    {
+      "id": "a2-new-Past-4-order",
+      "cefrLevel": "A2",
+      "skill": "Writing",
+      "topic": "Pasado simple",
+      "mode": "graded",
+      "kind": "order-words",
+      "instruction": "Ordena la oración.",
+      "content": "Fueron a la tienda el lunes.",
+      "words": [
+        "to",
+        "the",
+        "Monday.",
+        "on",
+        "went",
+        "store",
+        "They"
+      ],
+      "answer": "They went to the store on Monday.",
+      "acceptableAnswers": [
+        "They went to the store on Monday."
+      ],
+      "explanation": "Usa el pasado simple para hechos terminados; después de did, usa el verbo base.",
+      "grammarRule": "Subject + past verb / Did + subject + base verb?",
+      "extraExamples": [
+        "They went to the store on Monday."
+      ]
+    },
+    {
+      "id": "a2-new-Past-4-listen",
+      "cefrLevel": "A2",
+      "skill": "Listening",
+      "topic": "Pasado simple",
+      "mode": "graded",
+      "kind": "listen-type",
+      "instruction": "Escucha y escribe lo que oyes.",
+      "content": "Escribe la oración completa.",
+      "audioText": "They went to the store on Monday.",
+      "answer": "They went to the store on Monday.",
+      "acceptableAnswers": [
+        "They went to the store on Monday."
+      ],
+      "explanation": "Compara con la transcripción.",
+      "extraExamples": [
+        "They went to the store on Monday."
+      ]
+    },
+    {
+      "id": "a2-new-Past-5",
+      "cefrLevel": "A2",
+      "skill": "Grammar",
+      "topic": "Pasado simple",
+      "mode": "graded",
+      "kind": "fill-sentence",
+      "instruction": "Elige la opción correcta.",
+      "content": "He ____ the problem last night.",
+      "options": [
+        "find",
+        "found",
+        "finded"
+      ],
+      "answer": "found",
+      "acceptableAnswers": [
+        "found"
+      ],
+      "explanation": "Usa el pasado simple para hechos terminados; después de did, usa el verbo base.",
+      "grammarRule": "Subject + past verb / Did + subject + base verb?",
+      "extraExamples": [
+        "He found the problem last night."
+      ]
+    },
+    {
+      "id": "a2-new-Past-6",
+      "cefrLevel": "A2",
+      "skill": "Grammar",
+      "topic": "Pasado simple",
+      "mode": "graded",
+      "kind": "fill-sentence",
+      "instruction": "Elige la opción correcta.",
+      "content": "Did the meeting ____ on time?",
+      "options": [
+        "started",
+        "start",
+        "starts"
+      ],
+      "answer": "start",
+      "acceptableAnswers": [
+        "start"
+      ],
+      "explanation": "Usa el pasado simple para hechos terminados; después de did, usa el verbo base.",
+      "grammarRule": "Subject + past verb / Did + subject + base verb?",
+      "extraExamples": [
+        "Did the meeting start on time?"
+      ]
+    },
+    {
+      "id": "a2-new-Past-7",
+      "cefrLevel": "A2",
+      "skill": "Grammar",
+      "topic": "Pasado simple",
+      "mode": "graded",
+      "kind": "fill-sentence",
+      "instruction": "Elige la opción correcta.",
+      "content": "I ____ tired after work.",
+      "options": [
+        "was",
+        "were",
+        "am"
+      ],
+      "answer": "was",
+      "acceptableAnswers": [
+        "was"
+      ],
+      "explanation": "Usa el pasado simple para hechos terminados; después de did, usa el verbo base.",
+      "grammarRule": "Subject + past verb / Did + subject + base verb?",
+      "extraExamples": [
+        "I was tired after work."
+      ]
+    },
+    {
+      "id": "a2-new-Plans-0",
+      "cefrLevel": "A2",
+      "skill": "Grammar",
+      "topic": "Planes y futuro",
+      "mode": "graded",
+      "kind": "fill-sentence",
+      "instruction": "Elige la opción correcta.",
+      "content": "I ____ study tonight.",
+      "options": [
+        "am going to",
+        "am go to",
+        "going"
+      ],
+      "answer": "am going to",
+      "acceptableAnswers": [
+        "am going to"
+      ],
+      "explanation": "Usa going to para planes e intenciones y will para decisiones espontáneas o predicciones.",
+      "grammarRule": "Subject + be going to + verb / Subject + will + verb",
+      "extraExamples": [
+        "I am going to study tonight."
+      ]
+    },
+    {
+      "id": "a2-new-Plans-0-order",
+      "cefrLevel": "A2",
+      "skill": "Writing",
+      "topic": "Planes y futuro",
+      "mode": "graded",
+      "kind": "order-words",
+      "instruction": "Ordena la oración.",
+      "content": "Voy a estudiar esta noche.",
+      "words": [
+        "tonight.",
+        "am",
+        "study",
+        "going",
+        "I",
+        "to"
+      ],
+      "answer": "I am going to study tonight.",
+      "acceptableAnswers": [
+        "I am going to study tonight."
+      ],
+      "explanation": "Usa going to para planes e intenciones y will para decisiones espontáneas o predicciones.",
+      "grammarRule": "Subject + be going to + verb / Subject + will + verb",
+      "extraExamples": [
+        "I am going to study tonight."
+      ]
+    },
+    {
+      "id": "a2-new-Plans-0-listen",
+      "cefrLevel": "A2",
+      "skill": "Listening",
+      "topic": "Planes y futuro",
+      "mode": "graded",
+      "kind": "listen-type",
+      "instruction": "Escucha y escribe lo que oyes.",
+      "content": "Escribe la oración completa.",
+      "audioText": "I am going to study tonight.",
+      "answer": "I am going to study tonight.",
+      "acceptableAnswers": [
+        "I am going to study tonight."
+      ],
+      "explanation": "Compara con la transcripción.",
+      "extraExamples": [
+        "I am going to study tonight."
+      ]
+    },
+    {
+      "id": "a2-new-Plans-1",
+      "cefrLevel": "A2",
+      "skill": "Grammar",
+      "topic": "Planes y futuro",
+      "mode": "graded",
+      "kind": "fill-sentence",
+      "instruction": "Elige la opción correcta.",
+      "content": "We ____ visit my parents.",
+      "options": [
+        "going to",
+        "are going to",
+        "is going to"
+      ],
+      "answer": "are going to",
+      "acceptableAnswers": [
+        "are going to"
+      ],
+      "explanation": "Usa going to para planes e intenciones y will para decisiones espontáneas o predicciones.",
+      "grammarRule": "Subject + be going to + verb / Subject + will + verb",
+      "extraExamples": [
+        "We are going to visit my parents."
+      ]
+    },
+    {
+      "id": "a2-new-Plans-1-order",
+      "cefrLevel": "A2",
+      "skill": "Writing",
+      "topic": "Planes y futuro",
+      "mode": "graded",
+      "kind": "order-words",
+      "instruction": "Ordena la oración.",
+      "content": "Vamos a visitar a mis padres.",
+      "words": [
+        "my",
+        "are",
+        "going",
+        "parents.",
+        "visit",
+        "We",
+        "to"
+      ],
+      "answer": "We are going to visit my parents.",
+      "acceptableAnswers": [
+        "We are going to visit my parents."
+      ],
+      "explanation": "Usa going to para planes e intenciones y will para decisiones espontáneas o predicciones.",
+      "grammarRule": "Subject + be going to + verb / Subject + will + verb",
+      "extraExamples": [
+        "We are going to visit my parents."
+      ]
+    },
+    {
+      "id": "a2-new-Plans-1-listen",
+      "cefrLevel": "A2",
+      "skill": "Listening",
+      "topic": "Planes y futuro",
+      "mode": "graded",
+      "kind": "listen-type",
+      "instruction": "Escucha y escribe lo que oyes.",
+      "content": "Escribe la oración completa.",
+      "audioText": "We are going to visit my parents.",
+      "answer": "We are going to visit my parents.",
+      "acceptableAnswers": [
+        "We are going to visit my parents."
+      ],
+      "explanation": "Compara con la transcripción.",
+      "extraExamples": [
+        "We are going to visit my parents."
+      ]
+    },
+    {
+      "id": "a2-new-Plans-2",
+      "cefrLevel": "A2",
+      "skill": "Grammar",
+      "topic": "Planes y futuro",
+      "mode": "graded",
+      "kind": "fill-sentence",
+      "instruction": "Elige la opción correcta.",
+      "content": "I think it ____ tomorrow.",
+      "options": [
+        "rains yesterday",
+        "will rains",
+        "will rain"
+      ],
+      "answer": "will rain",
+      "acceptableAnswers": [
+        "will rain"
+      ],
+      "explanation": "Usa going to para planes e intenciones y will para decisiones espontáneas o predicciones.",
+      "grammarRule": "Subject + be going to + verb / Subject + will + verb",
+      "extraExamples": [
+        "I think it will rain tomorrow."
+      ]
+    },
+    {
+      "id": "a2-new-Plans-2-order",
+      "cefrLevel": "A2",
+      "skill": "Writing",
+      "topic": "Planes y futuro",
+      "mode": "graded",
+      "kind": "order-words",
+      "instruction": "Ordena la oración.",
+      "content": "Creo que lloverá mañana.",
+      "words": [
+        "rain",
+        "it",
+        "tomorrow.",
+        "I",
+        "will",
+        "think"
+      ],
+      "answer": "I think it will rain tomorrow.",
+      "acceptableAnswers": [
+        "I think it will rain tomorrow."
+      ],
+      "explanation": "Usa going to para planes e intenciones y will para decisiones espontáneas o predicciones.",
+      "grammarRule": "Subject + be going to + verb / Subject + will + verb",
+      "extraExamples": [
+        "I think it will rain tomorrow."
+      ]
+    },
+    {
+      "id": "a2-new-Plans-2-listen",
+      "cefrLevel": "A2",
+      "skill": "Listening",
+      "topic": "Planes y futuro",
+      "mode": "graded",
+      "kind": "listen-type",
+      "instruction": "Escucha y escribe lo que oyes.",
+      "content": "Escribe la oración completa.",
+      "audioText": "I think it will rain tomorrow.",
+      "answer": "I think it will rain tomorrow.",
+      "acceptableAnswers": [
+        "I think it will rain tomorrow."
+      ],
+      "explanation": "Compara con la transcripción.",
+      "extraExamples": [
+        "I think it will rain tomorrow."
+      ]
+    },
+    {
+      "id": "a2-new-Plans-3",
+      "cefrLevel": "A2",
+      "skill": "Grammar",
+      "topic": "Planes y futuro",
+      "mode": "graded",
+      "kind": "fill-sentence",
+      "instruction": "Elige la opción correcta.",
+      "content": "She ____ buy a car.",
+      "options": [
+        "is going to",
+        "are going to",
+        "will to"
+      ],
+      "answer": "is going to",
+      "acceptableAnswers": [
+        "is going to"
+      ],
+      "explanation": "Usa going to para planes e intenciones y will para decisiones espontáneas o predicciones.",
+      "grammarRule": "Subject + be going to + verb / Subject + will + verb",
+      "extraExamples": [
+        "She is going to buy a car."
+      ]
+    },
+    {
+      "id": "a2-new-Plans-3-order",
+      "cefrLevel": "A2",
+      "skill": "Writing",
+      "topic": "Planes y futuro",
+      "mode": "graded",
+      "kind": "order-words",
+      "instruction": "Ordena la oración.",
+      "content": "Ella va a comprar un auto.",
+      "words": [
+        "is",
+        "buy",
+        "a",
+        "to",
+        "going",
+        "car.",
+        "She"
+      ],
+      "answer": "She is going to buy a car.",
+      "acceptableAnswers": [
+        "She is going to buy a car."
+      ],
+      "explanation": "Usa going to para planes e intenciones y will para decisiones espontáneas o predicciones.",
+      "grammarRule": "Subject + be going to + verb / Subject + will + verb",
+      "extraExamples": [
+        "She is going to buy a car."
+      ]
+    },
+    {
+      "id": "a2-new-Plans-3-listen",
+      "cefrLevel": "A2",
+      "skill": "Listening",
+      "topic": "Planes y futuro",
+      "mode": "graded",
+      "kind": "listen-type",
+      "instruction": "Escucha y escribe lo que oyes.",
+      "content": "Escribe la oración completa.",
+      "audioText": "She is going to buy a car.",
+      "answer": "She is going to buy a car.",
+      "acceptableAnswers": [
+        "She is going to buy a car."
+      ],
+      "explanation": "Compara con la transcripción.",
+      "extraExamples": [
+        "She is going to buy a car."
+      ]
+    },
+    {
+      "id": "a2-new-Plans-4",
+      "cefrLevel": "A2",
+      "skill": "Grammar",
+      "topic": "Planes y futuro",
+      "mode": "graded",
+      "kind": "fill-sentence",
+      "instruction": "Elige la opción correcta.",
+      "content": "I ____ you with that box.",
+      "options": [
+        "will helps",
+        "will helping",
+        "will help"
+      ],
+      "answer": "will help",
+      "acceptableAnswers": [
+        "will help"
+      ],
+      "explanation": "Usa going to para planes e intenciones y will para decisiones espontáneas o predicciones.",
+      "grammarRule": "Subject + be going to + verb / Subject + will + verb",
+      "extraExamples": [
+        "I will help you with that box."
+      ]
+    },
+    {
+      "id": "a2-new-Plans-4-order",
+      "cefrLevel": "A2",
+      "skill": "Writing",
+      "topic": "Planes y futuro",
+      "mode": "graded",
+      "kind": "order-words",
+      "instruction": "Ordena la oración.",
+      "content": "Te ayudaré con esa caja.",
+      "words": [
+        "you",
+        "box.",
+        "will",
+        "help",
+        "that",
+        "I",
+        "with"
+      ],
+      "answer": "I will help you with that box.",
+      "acceptableAnswers": [
+        "I will help you with that box."
+      ],
+      "explanation": "Usa going to para planes e intenciones y will para decisiones espontáneas o predicciones.",
+      "grammarRule": "Subject + be going to + verb / Subject + will + verb",
+      "extraExamples": [
+        "I will help you with that box."
+      ]
+    },
+    {
+      "id": "a2-new-Plans-4-listen",
+      "cefrLevel": "A2",
+      "skill": "Listening",
+      "topic": "Planes y futuro",
+      "mode": "graded",
+      "kind": "listen-type",
+      "instruction": "Escucha y escribe lo que oyes.",
+      "content": "Escribe la oración completa.",
+      "audioText": "I will help you with that box.",
+      "answer": "I will help you with that box.",
+      "acceptableAnswers": [
+        "I will help you with that box."
+      ],
+      "explanation": "Compara con la transcripción.",
+      "extraExamples": [
+        "I will help you with that box."
+      ]
+    },
+    {
+      "id": "a2-new-Plans-5",
+      "cefrLevel": "A2",
+      "skill": "Grammar",
+      "topic": "Planes y futuro",
+      "mode": "graded",
+      "kind": "fill-sentence",
+      "instruction": "Elige la opción correcta.",
+      "content": "____ you going to attend the meeting?",
+      "options": [
+        "Are",
+        "Is",
+        "Do"
+      ],
+      "answer": "Are",
+      "acceptableAnswers": [
+        "Are"
+      ],
+      "explanation": "Usa going to para planes e intenciones y will para decisiones espontáneas o predicciones.",
+      "grammarRule": "Subject + be going to + verb / Subject + will + verb",
+      "extraExamples": [
+        "Are you going to attend the meeting?"
+      ]
+    },
+    {
+      "id": "a2-new-Plans-6",
+      "cefrLevel": "A2",
+      "skill": "Grammar",
+      "topic": "Planes y futuro",
+      "mode": "graded",
+      "kind": "fill-sentence",
+      "instruction": "Elige la opción correcta.",
+      "content": "They will ____ at noon.",
+      "options": [
+        "arrives",
+        "arrived",
+        "arrive"
+      ],
+      "answer": "arrive",
+      "acceptableAnswers": [
+        "arrive"
+      ],
+      "explanation": "Usa going to para planes e intenciones y will para decisiones espontáneas o predicciones.",
+      "grammarRule": "Subject + be going to + verb / Subject + will + verb",
+      "extraExamples": [
+        "They will arrive at noon."
+      ]
+    },
+    {
+      "id": "a2-new-Plans-7",
+      "cefrLevel": "A2",
+      "skill": "Grammar",
+      "topic": "Planes y futuro",
+      "mode": "graded",
+      "kind": "fill-sentence",
+      "instruction": "Elige la opción correcta.",
+      "content": "He is going to ____ the supplier.",
+      "options": [
+        "called",
+        "call",
+        "calls"
+      ],
+      "answer": "call",
+      "acceptableAnswers": [
+        "call"
+      ],
+      "explanation": "Usa going to para planes e intenciones y will para decisiones espontáneas o predicciones.",
+      "grammarRule": "Subject + be going to + verb / Subject + will + verb",
+      "extraExamples": [
+        "He is going to call the supplier."
+      ]
+    },
+    {
+      "id": "a2-new-Modals-0",
+      "cefrLevel": "A2",
+      "skill": "Grammar",
+      "topic": "Modales y solicitudes",
+      "mode": "graded",
+      "kind": "fill-sentence",
+      "instruction": "Elige la opción correcta.",
+      "content": "____ you open the window, please?",
+      "options": [
+        "Could",
+        "Are",
+        "Does"
+      ],
+      "answer": "Could",
+      "acceptableAnswers": [
+        "Could"
+      ],
+      "explanation": "Después de can, could, should y must, usa el verbo base. El significado depende del contexto.",
+      "grammarRule": "Subject + modal + base verb",
+      "extraExamples": [
+        "Could you open the window, please?"
+      ]
+    },
+    {
+      "id": "a2-new-Modals-0-order",
+      "cefrLevel": "A2",
+      "skill": "Writing",
+      "topic": "Modales y solicitudes",
+      "mode": "graded",
+      "kind": "order-words",
+      "instruction": "Ordena la oración.",
+      "content": "¿Podrías abrir la ventana, por favor?",
+      "words": [
+        "you",
+        "open",
+        "please?",
+        "window,",
+        "the",
+        "Could"
+      ],
+      "answer": "Could you open the window, please?",
+      "acceptableAnswers": [
+        "Could you open the window, please?"
+      ],
+      "explanation": "Después de can, could, should y must, usa el verbo base. El significado depende del contexto.",
+      "grammarRule": "Subject + modal + base verb",
+      "extraExamples": [
+        "Could you open the window, please?"
+      ]
+    },
+    {
+      "id": "a2-new-Modals-0-listen",
+      "cefrLevel": "A2",
+      "skill": "Listening",
+      "topic": "Modales y solicitudes",
+      "mode": "graded",
+      "kind": "listen-type",
+      "instruction": "Escucha y escribe lo que oyes.",
+      "content": "Escribe la oración completa.",
+      "audioText": "Could you open the window, please?",
+      "answer": "Could you open the window, please?",
+      "acceptableAnswers": [
+        "Could you open the window, please?"
+      ],
+      "explanation": "Compara con la transcripción.",
+      "extraExamples": [
+        "Could you open the window, please?"
+      ]
+    },
+    {
+      "id": "a2-new-Modals-1",
+      "cefrLevel": "A2",
+      "skill": "Grammar",
+      "topic": "Modales y solicitudes",
+      "mode": "graded",
+      "kind": "fill-sentence",
+      "instruction": "Elige la opción correcta.",
+      "content": "You ____ after a long shift.",
+      "options": [
+        "should rest",
+        "should to rest",
+        "should rests"
+      ],
+      "answer": "should rest",
+      "acceptableAnswers": [
+        "should rest"
+      ],
+      "explanation": "Después de can, could, should y must, usa el verbo base. El significado depende del contexto.",
+      "grammarRule": "Subject + modal + base verb",
+      "extraExamples": [
+        "You should rest after a long shift."
+      ]
+    },
+    {
+      "id": "a2-new-Modals-1-order",
+      "cefrLevel": "A2",
+      "skill": "Writing",
+      "topic": "Modales y solicitudes",
+      "mode": "graded",
+      "kind": "order-words",
+      "instruction": "Ordena la oración.",
+      "content": "Deberías descansar después de un turno largo.",
+      "words": [
+        "long",
+        "shift.",
+        "a",
+        "rest",
+        "should",
+        "You",
+        "after"
+      ],
+      "answer": "You should rest after a long shift.",
+      "acceptableAnswers": [
+        "You should rest after a long shift."
+      ],
+      "explanation": "Después de can, could, should y must, usa el verbo base. El significado depende del contexto.",
+      "grammarRule": "Subject + modal + base verb",
+      "extraExamples": [
+        "You should rest after a long shift."
+      ]
+    },
+    {
+      "id": "a2-new-Modals-1-listen",
+      "cefrLevel": "A2",
+      "skill": "Listening",
+      "topic": "Modales y solicitudes",
+      "mode": "graded",
+      "kind": "listen-type",
+      "instruction": "Escucha y escribe lo que oyes.",
+      "content": "Escribe la oración completa.",
+      "audioText": "You should rest after a long shift.",
+      "answer": "You should rest after a long shift.",
+      "acceptableAnswers": [
+        "You should rest after a long shift."
+      ],
+      "explanation": "Compara con la transcripción.",
+      "extraExamples": [
+        "You should rest after a long shift."
+      ]
+    },
+    {
+      "id": "a2-new-Modals-2",
+      "cefrLevel": "A2",
+      "skill": "Grammar",
+      "topic": "Modales y solicitudes",
+      "mode": "graded",
+      "kind": "fill-sentence",
+      "instruction": "Elige la opción correcta.",
+      "content": "I can ____ the problem.",
+      "options": [
+        "explaining",
+        "explain",
+        "explains"
+      ],
+      "answer": "explain",
+      "acceptableAnswers": [
+        "explain"
+      ],
+      "explanation": "Después de can, could, should y must, usa el verbo base. El significado depende del contexto.",
+      "grammarRule": "Subject + modal + base verb",
+      "extraExamples": [
+        "I can explain the problem."
+      ]
+    },
+    {
+      "id": "a2-new-Modals-2-order",
+      "cefrLevel": "A2",
+      "skill": "Writing",
+      "topic": "Modales y solicitudes",
+      "mode": "graded",
+      "kind": "order-words",
+      "instruction": "Ordena la oración.",
+      "content": "Puedo explicar el problema.",
+      "words": [
+        "problem.",
+        "can",
+        "explain",
+        "the",
+        "I"
+      ],
+      "answer": "I can explain the problem.",
+      "acceptableAnswers": [
+        "I can explain the problem."
+      ],
+      "explanation": "Después de can, could, should y must, usa el verbo base. El significado depende del contexto.",
+      "grammarRule": "Subject + modal + base verb",
+      "extraExamples": [
+        "I can explain the problem."
+      ]
+    },
+    {
+      "id": "a2-new-Modals-2-listen",
+      "cefrLevel": "A2",
+      "skill": "Listening",
+      "topic": "Modales y solicitudes",
+      "mode": "graded",
+      "kind": "listen-type",
+      "instruction": "Escucha y escribe lo que oyes.",
+      "content": "Escribe la oración completa.",
+      "audioText": "I can explain the problem.",
+      "answer": "I can explain the problem.",
+      "acceptableAnswers": [
+        "I can explain the problem."
+      ],
+      "explanation": "Compara con la transcripción.",
+      "extraExamples": [
+        "I can explain the problem."
+      ]
+    },
+    {
+      "id": "a2-new-Modals-3",
+      "cefrLevel": "A2",
+      "skill": "Grammar",
+      "topic": "Modales y solicitudes",
+      "mode": "graded",
+      "kind": "fill-sentence",
+      "instruction": "Elige la opción correcta.",
+      "content": "We must ____ protective equipment.",
+      "options": [
+        "to wear",
+        "wear",
+        "wears"
+      ],
+      "answer": "wear",
+      "acceptableAnswers": [
+        "wear"
+      ],
+      "explanation": "Después de can, could, should y must, usa el verbo base. El significado depende del contexto.",
+      "grammarRule": "Subject + modal + base verb",
+      "extraExamples": [
+        "We must wear protective equipment."
+      ]
+    },
+    {
+      "id": "a2-new-Modals-3-order",
+      "cefrLevel": "A2",
+      "skill": "Writing",
+      "topic": "Modales y solicitudes",
+      "mode": "graded",
+      "kind": "order-words",
+      "instruction": "Ordena la oración.",
+      "content": "Debemos usar equipo de protección.",
+      "words": [
+        "protective",
+        "must",
+        "We",
+        "wear",
+        "equipment."
+      ],
+      "answer": "We must wear protective equipment.",
+      "acceptableAnswers": [
+        "We must wear protective equipment."
+      ],
+      "explanation": "Después de can, could, should y must, usa el verbo base. El significado depende del contexto.",
+      "grammarRule": "Subject + modal + base verb",
+      "extraExamples": [
+        "We must wear protective equipment."
+      ]
+    },
+    {
+      "id": "a2-new-Modals-3-listen",
+      "cefrLevel": "A2",
+      "skill": "Listening",
+      "topic": "Modales y solicitudes",
+      "mode": "graded",
+      "kind": "listen-type",
+      "instruction": "Escucha y escribe lo que oyes.",
+      "content": "Escribe la oración completa.",
+      "audioText": "We must wear protective equipment.",
+      "answer": "We must wear protective equipment.",
+      "acceptableAnswers": [
+        "We must wear protective equipment."
+      ],
+      "explanation": "Compara con la transcripción.",
+      "extraExamples": [
+        "We must wear protective equipment."
+      ]
+    },
+    {
+      "id": "a2-new-Modals-4",
+      "cefrLevel": "A2",
+      "skill": "Grammar",
+      "topic": "Modales y solicitudes",
+      "mode": "graded",
+      "kind": "fill-sentence",
+      "instruction": "Elige la opción correcta.",
+      "content": "You should ____ for clarification.",
+      "options": [
+        "ask",
+        "asked",
+        "asks"
+      ],
+      "answer": "ask",
+      "acceptableAnswers": [
+        "ask"
+      ],
+      "explanation": "Después de can, could, should y must, usa el verbo base. El significado depende del contexto.",
+      "grammarRule": "Subject + modal + base verb",
+      "extraExamples": [
+        "You should ask for clarification."
+      ]
+    },
+    {
+      "id": "a2-new-Modals-4-order",
+      "cefrLevel": "A2",
+      "skill": "Writing",
+      "topic": "Modales y solicitudes",
+      "mode": "graded",
+      "kind": "order-words",
+      "instruction": "Ordena la oración.",
+      "content": "Deberías pedir una aclaración.",
+      "words": [
+        "clarification.",
+        "You",
+        "for",
+        "ask",
+        "should"
+      ],
+      "answer": "You should ask for clarification.",
+      "acceptableAnswers": [
+        "You should ask for clarification."
+      ],
+      "explanation": "Después de can, could, should y must, usa el verbo base. El significado depende del contexto.",
+      "grammarRule": "Subject + modal + base verb",
+      "extraExamples": [
+        "You should ask for clarification."
+      ]
+    },
+    {
+      "id": "a2-new-Modals-4-listen",
+      "cefrLevel": "A2",
+      "skill": "Listening",
+      "topic": "Modales y solicitudes",
+      "mode": "graded",
+      "kind": "listen-type",
+      "instruction": "Escucha y escribe lo que oyes.",
+      "content": "Escribe la oración completa.",
+      "audioText": "You should ask for clarification.",
+      "answer": "You should ask for clarification.",
+      "acceptableAnswers": [
+        "You should ask for clarification."
+      ],
+      "explanation": "Compara con la transcripción.",
+      "extraExamples": [
+        "You should ask for clarification."
+      ]
+    },
+    {
+      "id": "a2-new-Modals-5",
+      "cefrLevel": "A2",
+      "skill": "Grammar",
+      "topic": "Modales y solicitudes",
+      "mode": "graded",
+      "kind": "fill-sentence",
+      "instruction": "Elige la opción correcta.",
+      "content": "____ she speak English?",
+      "options": [
+        "Is",
+        "Does",
+        "Can"
+      ],
+      "answer": "Can",
+      "acceptableAnswers": [
+        "Can"
+      ],
+      "explanation": "Después de can, could, should y must, usa el verbo base. El significado depende del contexto.",
+      "grammarRule": "Subject + modal + base verb",
+      "extraExamples": [
+        "Can she speak English?"
+      ]
+    },
+    {
+      "id": "a2-new-Modals-6",
+      "cefrLevel": "A2",
+      "skill": "Grammar",
+      "topic": "Modales y solicitudes",
+      "mode": "graded",
+      "kind": "fill-sentence",
+      "instruction": "Elige la opción correcta.",
+      "content": "I could not ____ the question.",
+      "options": [
+        "hears",
+        "heard",
+        "hear"
+      ],
+      "answer": "hear",
+      "acceptableAnswers": [
+        "hear"
+      ],
+      "explanation": "Después de can, could, should y must, usa el verbo base. El significado depende del contexto.",
+      "grammarRule": "Subject + modal + base verb",
+      "extraExamples": [
+        "I could not hear the question."
+      ]
+    },
+    {
+      "id": "a2-new-Modals-7",
+      "cefrLevel": "A2",
+      "skill": "Grammar",
+      "topic": "Modales y solicitudes",
+      "mode": "graded",
+      "kind": "fill-sentence",
+      "instruction": "Elige la opción correcta.",
+      "content": "You must not ____ this area.",
+      "options": [
+        "enters",
+        "to enter",
+        "enter"
+      ],
+      "answer": "enter",
+      "acceptableAnswers": [
+        "enter"
+      ],
+      "explanation": "Después de can, could, should y must, usa el verbo base. El significado depende del contexto.",
+      "grammarRule": "Subject + modal + base verb",
+      "extraExamples": [
+        "You must not enter this area."
+      ]
+    },
+    {
+      "id": "a2-new-Experiences-0",
+      "cefrLevel": "A2",
+      "skill": "Grammar",
+      "topic": "Present perfect",
+      "mode": "graded",
+      "kind": "fill-sentence",
+      "instruction": "Elige la opción correcta.",
+      "content": "I ____ with SQL before.",
+      "options": [
+        "has worked",
+        "have work",
+        "have worked"
+      ],
+      "answer": "have worked",
+      "acceptableAnswers": [
+        "have worked"
+      ],
+      "explanation": "Usa have/has + participio para experiencias y acciones relevantes en el presente, sin fecha pasada terminada.",
+      "grammarRule": "Subject + have/has + past participle",
+      "extraExamples": [
+        "I have worked with SQL before."
+      ]
+    },
+    {
+      "id": "a2-new-Experiences-0-order",
+      "cefrLevel": "A2",
+      "skill": "Writing",
+      "topic": "Present perfect",
+      "mode": "graded",
+      "kind": "order-words",
+      "instruction": "Ordena la oración.",
+      "content": "He trabajado con SQL antes.",
+      "words": [
+        "I",
+        "before.",
+        "SQL",
+        "worked",
+        "have",
+        "with"
+      ],
+      "answer": "I have worked with SQL before.",
+      "acceptableAnswers": [
+        "I have worked with SQL before."
+      ],
+      "explanation": "Usa have/has + participio para experiencias y acciones relevantes en el presente, sin fecha pasada terminada.",
+      "grammarRule": "Subject + have/has + past participle",
+      "extraExamples": [
+        "I have worked with SQL before."
+      ]
+    },
+    {
+      "id": "a2-new-Experiences-0-listen",
+      "cefrLevel": "A2",
+      "skill": "Listening",
+      "topic": "Present perfect",
+      "mode": "graded",
+      "kind": "listen-type",
+      "instruction": "Escucha y escribe lo que oyes.",
+      "content": "Escribe la oración completa.",
+      "audioText": "I have worked with SQL before.",
+      "answer": "I have worked with SQL before.",
+      "acceptableAnswers": [
+        "I have worked with SQL before."
+      ],
+      "explanation": "Compara con la transcripción.",
+      "extraExamples": [
+        "I have worked with SQL before."
+      ]
+    },
+    {
+      "id": "a2-new-Experiences-1",
+      "cefrLevel": "A2",
+      "skill": "Grammar",
+      "topic": "Present perfect",
+      "mode": "graded",
+      "kind": "fill-sentence",
+      "instruction": "Elige la opción correcta.",
+      "content": "She ____ never visited London.",
+      "options": [
+        "is",
+        "has",
+        "have"
+      ],
+      "answer": "has",
+      "acceptableAnswers": [
+        "has"
+      ],
+      "explanation": "Usa have/has + participio para experiencias y acciones relevantes en el presente, sin fecha pasada terminada.",
+      "grammarRule": "Subject + have/has + past participle",
+      "extraExamples": [
+        "She has never visited London."
+      ]
+    },
+    {
+      "id": "a2-new-Experiences-1-order",
+      "cefrLevel": "A2",
+      "skill": "Writing",
+      "topic": "Present perfect",
+      "mode": "graded",
+      "kind": "order-words",
+      "instruction": "Ordena la oración.",
+      "content": "Ella nunca ha visitado Londres.",
+      "words": [
+        "never",
+        "She",
+        "has",
+        "London.",
+        "visited"
+      ],
+      "answer": "She has never visited London.",
+      "acceptableAnswers": [
+        "She has never visited London."
+      ],
+      "explanation": "Usa have/has + participio para experiencias y acciones relevantes en el presente, sin fecha pasada terminada.",
+      "grammarRule": "Subject + have/has + past participle",
+      "extraExamples": [
+        "She has never visited London."
+      ]
+    },
+    {
+      "id": "a2-new-Experiences-1-listen",
+      "cefrLevel": "A2",
+      "skill": "Listening",
+      "topic": "Present perfect",
+      "mode": "graded",
+      "kind": "listen-type",
+      "instruction": "Escucha y escribe lo que oyes.",
+      "content": "Escribe la oración completa.",
+      "audioText": "She has never visited London.",
+      "answer": "She has never visited London.",
+      "acceptableAnswers": [
+        "She has never visited London."
+      ],
+      "explanation": "Compara con la transcripción.",
+      "extraExamples": [
+        "She has never visited London."
+      ]
+    },
+    {
+      "id": "a2-new-Experiences-2",
+      "cefrLevel": "A2",
+      "skill": "Grammar",
+      "topic": "Present perfect",
+      "mode": "graded",
+      "kind": "fill-sentence",
+      "instruction": "Elige la opción correcta.",
+      "content": "We have already ____ the email.",
+      "options": [
+        "send",
+        "sended",
+        "sent"
+      ],
+      "answer": "sent",
+      "acceptableAnswers": [
+        "sent"
+      ],
+      "explanation": "Usa have/has + participio para experiencias y acciones relevantes en el presente, sin fecha pasada terminada.",
+      "grammarRule": "Subject + have/has + past participle",
+      "extraExamples": [
+        "We have already sent the email."
+      ]
+    },
+    {
+      "id": "a2-new-Experiences-2-order",
+      "cefrLevel": "A2",
+      "skill": "Writing",
+      "topic": "Present perfect",
+      "mode": "graded",
+      "kind": "order-words",
+      "instruction": "Ordena la oración.",
+      "content": "Ya hemos enviado el correo.",
+      "words": [
+        "email.",
+        "have",
+        "the",
+        "already",
+        "sent",
+        "We"
+      ],
+      "answer": "We have already sent the email.",
+      "acceptableAnswers": [
+        "We have already sent the email."
+      ],
+      "explanation": "Usa have/has + participio para experiencias y acciones relevantes en el presente, sin fecha pasada terminada.",
+      "grammarRule": "Subject + have/has + past participle",
+      "extraExamples": [
+        "We have already sent the email."
+      ]
+    },
+    {
+      "id": "a2-new-Experiences-2-listen",
+      "cefrLevel": "A2",
+      "skill": "Listening",
+      "topic": "Present perfect",
+      "mode": "graded",
+      "kind": "listen-type",
+      "instruction": "Escucha y escribe lo que oyes.",
+      "content": "Escribe la oración completa.",
+      "audioText": "We have already sent the email.",
+      "answer": "We have already sent the email.",
+      "acceptableAnswers": [
+        "We have already sent the email."
+      ],
+      "explanation": "Compara con la transcripción.",
+      "extraExamples": [
+        "We have already sent the email."
+      ]
+    },
+    {
+      "id": "a2-new-Experiences-3",
+      "cefrLevel": "A2",
+      "skill": "Grammar",
+      "topic": "Present perfect",
+      "mode": "graded",
+      "kind": "fill-sentence",
+      "instruction": "Elige la opción correcta.",
+      "content": "____ you ever used this software?",
+      "options": [
+        "Have",
+        "Did yesterday",
+        "Has"
+      ],
+      "answer": "Have",
+      "acceptableAnswers": [
+        "Have"
+      ],
+      "explanation": "Usa have/has + participio para experiencias y acciones relevantes en el presente, sin fecha pasada terminada.",
+      "grammarRule": "Subject + have/has + past participle",
+      "extraExamples": [
+        "Have you ever used this software?"
+      ]
+    },
+    {
+      "id": "a2-new-Experiences-3-order",
+      "cefrLevel": "A2",
+      "skill": "Writing",
+      "topic": "Present perfect",
+      "mode": "graded",
+      "kind": "order-words",
+      "instruction": "Ordena la oración.",
+      "content": "¿Has usado este software alguna vez?",
+      "words": [
+        "used",
+        "software?",
+        "ever",
+        "Have",
+        "you",
+        "this"
+      ],
+      "answer": "Have you ever used this software?",
+      "acceptableAnswers": [
+        "Have you ever used this software?"
+      ],
+      "explanation": "Usa have/has + participio para experiencias y acciones relevantes en el presente, sin fecha pasada terminada.",
+      "grammarRule": "Subject + have/has + past participle",
+      "extraExamples": [
+        "Have you ever used this software?"
+      ]
+    },
+    {
+      "id": "a2-new-Experiences-3-listen",
+      "cefrLevel": "A2",
+      "skill": "Listening",
+      "topic": "Present perfect",
+      "mode": "graded",
+      "kind": "listen-type",
+      "instruction": "Escucha y escribe lo que oyes.",
+      "content": "Escribe la oración completa.",
+      "audioText": "Have you ever used this software?",
+      "answer": "Have you ever used this software?",
+      "acceptableAnswers": [
+        "Have you ever used this software?"
+      ],
+      "explanation": "Compara con la transcripción.",
+      "extraExamples": [
+        "Have you ever used this software?"
+      ]
+    },
+    {
+      "id": "a2-new-Experiences-4",
+      "cefrLevel": "A2",
+      "skill": "Grammar",
+      "topic": "Present perfect",
+      "mode": "graded",
+      "kind": "fill-sentence",
+      "instruction": "Elige la opción correcta.",
+      "content": "He has ____ his assignment.",
+      "options": [
+        "finishing",
+        "finished",
+        "finish"
+      ],
+      "answer": "finished",
+      "acceptableAnswers": [
+        "finished"
+      ],
+      "explanation": "Usa have/has + participio para experiencias y acciones relevantes en el presente, sin fecha pasada terminada.",
+      "grammarRule": "Subject + have/has + past participle",
+      "extraExamples": [
+        "He has finished his assignment."
+      ]
+    },
+    {
+      "id": "a2-new-Experiences-4-order",
+      "cefrLevel": "A2",
+      "skill": "Writing",
+      "topic": "Present perfect",
+      "mode": "graded",
+      "kind": "order-words",
+      "instruction": "Ordena la oración.",
+      "content": "Él ha terminado su tarea.",
+      "words": [
+        "finished",
+        "has",
+        "He",
+        "assignment.",
+        "his"
+      ],
+      "answer": "He has finished his assignment.",
+      "acceptableAnswers": [
+        "He has finished his assignment."
+      ],
+      "explanation": "Usa have/has + participio para experiencias y acciones relevantes en el presente, sin fecha pasada terminada.",
+      "grammarRule": "Subject + have/has + past participle",
+      "extraExamples": [
+        "He has finished his assignment."
+      ]
+    },
+    {
+      "id": "a2-new-Experiences-4-listen",
+      "cefrLevel": "A2",
+      "skill": "Listening",
+      "topic": "Present perfect",
+      "mode": "graded",
+      "kind": "listen-type",
+      "instruction": "Escucha y escribe lo que oyes.",
+      "content": "Escribe la oración completa.",
+      "audioText": "He has finished his assignment.",
+      "answer": "He has finished his assignment.",
+      "acceptableAnswers": [
+        "He has finished his assignment."
+      ],
+      "explanation": "Compara con la transcripción.",
+      "extraExamples": [
+        "He has finished his assignment."
+      ]
+    },
+    {
+      "id": "a2-new-Experiences-5",
+      "cefrLevel": "A2",
+      "skill": "Grammar",
+      "topic": "Present perfect",
+      "mode": "graded",
+      "kind": "fill-sentence",
+      "instruction": "Elige la opción correcta.",
+      "content": "They ____ not arrived yet.",
+      "options": [
+        "have",
+        "are",
+        "has"
+      ],
+      "answer": "have",
+      "acceptableAnswers": [
+        "have"
+      ],
+      "explanation": "Usa have/has + participio para experiencias y acciones relevantes en el presente, sin fecha pasada terminada.",
+      "grammarRule": "Subject + have/has + past participle",
+      "extraExamples": [
+        "They have not arrived yet."
+      ]
+    },
+    {
+      "id": "a2-new-Experiences-6",
+      "cefrLevel": "A2",
+      "skill": "Grammar",
+      "topic": "Present perfect",
+      "mode": "graded",
+      "kind": "fill-sentence",
+      "instruction": "Elige la opción correcta.",
+      "content": "I have ____ her for three years.",
+      "options": [
+        "known",
+        "know",
+        "knew"
+      ],
+      "answer": "known",
+      "acceptableAnswers": [
+        "known"
+      ],
+      "explanation": "Usa have/has + participio para experiencias y acciones relevantes en el presente, sin fecha pasada terminada.",
+      "grammarRule": "Subject + have/has + past participle",
+      "extraExamples": [
+        "I have known her for three years."
+      ]
+    },
+    {
+      "id": "a2-new-Experiences-7",
+      "cefrLevel": "A2",
+      "skill": "Grammar",
+      "topic": "Present perfect",
+      "mode": "graded",
+      "kind": "fill-sentence",
+      "instruction": "Elige la opción correcta.",
+      "content": "Has the technician ____ the machine?",
+      "options": [
+        "repair",
+        "repaired",
+        "repairs"
+      ],
+      "answer": "repaired",
+      "acceptableAnswers": [
+        "repaired"
+      ],
+      "explanation": "Usa have/has + participio para experiencias y acciones relevantes en el presente, sin fecha pasada terminada.",
+      "grammarRule": "Subject + have/has + past participle",
+      "extraExamples": [
+        "Has the technician repaired the machine?"
+      ]
+    },
+    {
+      "id": "a2-new-Comparisons-0",
+      "cefrLevel": "A2",
+      "skill": "Grammar",
+      "topic": "Comparativos y descripciones",
+      "mode": "graded",
+      "kind": "fill-sentence",
+      "instruction": "Elige la opción correcta.",
+      "content": "This box is ____ than that one.",
+      "options": [
+        "more heavyer",
+        "heavyer",
+        "heavier"
+      ],
+      "answer": "heavier",
+      "acceptableAnswers": [
+        "heavier"
+      ],
+      "explanation": "Usa -er con muchos adjetivos cortos, more con adjetivos largos y than para comparar.",
+      "grammarRule": "A + be + comparative + than + B",
+      "extraExamples": [
+        "This box is heavier than that one."
+      ]
+    },
+    {
+      "id": "a2-new-Comparisons-0-order",
+      "cefrLevel": "A2",
+      "skill": "Writing",
+      "topic": "Comparativos y descripciones",
+      "mode": "graded",
+      "kind": "order-words",
+      "instruction": "Ordena la oración.",
+      "content": "Esta caja es más pesada que aquella.",
+      "words": [
+        "than",
+        "that",
+        "box",
+        "one.",
+        "This",
+        "is",
+        "heavier"
+      ],
+      "answer": "This box is heavier than that one.",
+      "acceptableAnswers": [
+        "This box is heavier than that one."
+      ],
+      "explanation": "Usa -er con muchos adjetivos cortos, more con adjetivos largos y than para comparar.",
+      "grammarRule": "A + be + comparative + than + B",
+      "extraExamples": [
+        "This box is heavier than that one."
+      ]
+    },
+    {
+      "id": "a2-new-Comparisons-0-listen",
+      "cefrLevel": "A2",
+      "skill": "Listening",
+      "topic": "Comparativos y descripciones",
+      "mode": "graded",
+      "kind": "listen-type",
+      "instruction": "Escucha y escribe lo que oyes.",
+      "content": "Escribe la oración completa.",
+      "audioText": "This box is heavier than that one.",
+      "answer": "This box is heavier than that one.",
+      "acceptableAnswers": [
+        "This box is heavier than that one."
+      ],
+      "explanation": "Compara con la transcripción.",
+      "extraExamples": [
+        "This box is heavier than that one."
+      ]
+    },
+    {
+      "id": "a2-new-Comparisons-1",
+      "cefrLevel": "A2",
+      "skill": "Grammar",
+      "topic": "Comparativos y descripciones",
+      "mode": "graded",
+      "kind": "fill-sentence",
+      "instruction": "Elige la opción correcta.",
+      "content": "The new software is ____.",
+      "options": [
+        "reliabler",
+        "more reliable",
+        "most reliable"
+      ],
+      "answer": "more reliable",
+      "acceptableAnswers": [
+        "more reliable"
+      ],
+      "explanation": "Usa -er con muchos adjetivos cortos, more con adjetivos largos y than para comparar.",
+      "grammarRule": "A + be + comparative + than + B",
+      "extraExamples": [
+        "The new software is more reliable."
+      ]
+    },
+    {
+      "id": "a2-new-Comparisons-1-order",
+      "cefrLevel": "A2",
+      "skill": "Writing",
+      "topic": "Comparativos y descripciones",
+      "mode": "graded",
+      "kind": "order-words",
+      "instruction": "Ordena la oración.",
+      "content": "El software nuevo es más confiable.",
+      "words": [
+        "new",
+        "is",
+        "more",
+        "The",
+        "software",
+        "reliable."
+      ],
+      "answer": "The new software is more reliable.",
+      "acceptableAnswers": [
+        "The new software is more reliable."
+      ],
+      "explanation": "Usa -er con muchos adjetivos cortos, more con adjetivos largos y than para comparar.",
+      "grammarRule": "A + be + comparative + than + B",
+      "extraExamples": [
+        "The new software is more reliable."
+      ]
+    },
+    {
+      "id": "a2-new-Comparisons-1-listen",
+      "cefrLevel": "A2",
+      "skill": "Listening",
+      "topic": "Comparativos y descripciones",
+      "mode": "graded",
+      "kind": "listen-type",
+      "instruction": "Escucha y escribe lo que oyes.",
+      "content": "Escribe la oración completa.",
+      "audioText": "The new software is more reliable.",
+      "answer": "The new software is more reliable.",
+      "acceptableAnswers": [
+        "The new software is more reliable."
+      ],
+      "explanation": "Compara con la transcripción.",
+      "extraExamples": [
+        "The new software is more reliable."
+      ]
+    },
+    {
+      "id": "a2-new-Comparisons-2",
+      "cefrLevel": "A2",
+      "skill": "Grammar",
+      "topic": "Comparativos y descripciones",
+      "mode": "graded",
+      "kind": "fill-sentence",
+      "instruction": "Elige la opción correcta.",
+      "content": "My commute is ____ now.",
+      "options": [
+        "short",
+        "shorter",
+        "shortest"
+      ],
+      "answer": "shorter",
+      "acceptableAnswers": [
+        "shorter"
+      ],
+      "explanation": "Usa -er con muchos adjetivos cortos, more con adjetivos largos y than para comparar.",
+      "grammarRule": "A + be + comparative + than + B",
+      "extraExamples": [
+        "My commute is shorter now."
+      ]
+    },
+    {
+      "id": "a2-new-Comparisons-2-order",
+      "cefrLevel": "A2",
+      "skill": "Writing",
+      "topic": "Comparativos y descripciones",
+      "mode": "graded",
+      "kind": "order-words",
+      "instruction": "Ordena la oración.",
+      "content": "Mi traslado es más corto ahora.",
+      "words": [
+        "now.",
+        "shorter",
+        "My",
+        "commute",
+        "is"
+      ],
+      "answer": "My commute is shorter now.",
+      "acceptableAnswers": [
+        "My commute is shorter now."
+      ],
+      "explanation": "Usa -er con muchos adjetivos cortos, more con adjetivos largos y than para comparar.",
+      "grammarRule": "A + be + comparative + than + B",
+      "extraExamples": [
+        "My commute is shorter now."
+      ]
+    },
+    {
+      "id": "a2-new-Comparisons-2-listen",
+      "cefrLevel": "A2",
+      "skill": "Listening",
+      "topic": "Comparativos y descripciones",
+      "mode": "graded",
+      "kind": "listen-type",
+      "instruction": "Escucha y escribe lo que oyes.",
+      "content": "Escribe la oración completa.",
+      "audioText": "My commute is shorter now.",
+      "answer": "My commute is shorter now.",
+      "acceptableAnswers": [
+        "My commute is shorter now."
+      ],
+      "explanation": "Compara con la transcripción.",
+      "extraExamples": [
+        "My commute is shorter now."
+      ]
+    },
+    {
+      "id": "a2-new-Comparisons-3",
+      "cefrLevel": "A2",
+      "skill": "Grammar",
+      "topic": "Comparativos y descripciones",
+      "mode": "graded",
+      "kind": "fill-sentence",
+      "instruction": "Elige la opción correcta.",
+      "content": "This design is ____ than the old one.",
+      "options": [
+        "best",
+        "gooder",
+        "better"
+      ],
+      "answer": "better",
+      "acceptableAnswers": [
+        "better"
+      ],
+      "explanation": "Usa -er con muchos adjetivos cortos, more con adjetivos largos y than para comparar.",
+      "grammarRule": "A + be + comparative + than + B",
+      "extraExamples": [
+        "This design is better than the old one."
+      ]
+    },
+    {
+      "id": "a2-new-Comparisons-3-order",
+      "cefrLevel": "A2",
+      "skill": "Writing",
+      "topic": "Comparativos y descripciones",
+      "mode": "graded",
+      "kind": "order-words",
+      "instruction": "Ordena la oración.",
+      "content": "Este diseño es mejor que el anterior.",
+      "words": [
+        "This",
+        "better",
+        "one.",
+        "the",
+        "than",
+        "design",
+        "is",
+        "old"
+      ],
+      "answer": "This design is better than the old one.",
+      "acceptableAnswers": [
+        "This design is better than the old one."
+      ],
+      "explanation": "Usa -er con muchos adjetivos cortos, more con adjetivos largos y than para comparar.",
+      "grammarRule": "A + be + comparative + than + B",
+      "extraExamples": [
+        "This design is better than the old one."
+      ]
+    },
+    {
+      "id": "a2-new-Comparisons-3-listen",
+      "cefrLevel": "A2",
+      "skill": "Listening",
+      "topic": "Comparativos y descripciones",
+      "mode": "graded",
+      "kind": "listen-type",
+      "instruction": "Escucha y escribe lo que oyes.",
+      "content": "Escribe la oración completa.",
+      "audioText": "This design is better than the old one.",
+      "answer": "This design is better than the old one.",
+      "acceptableAnswers": [
+        "This design is better than the old one."
+      ],
+      "explanation": "Compara con la transcripción.",
+      "extraExamples": [
+        "This design is better than the old one."
+      ]
+    },
+    {
+      "id": "a2-new-Comparisons-4",
+      "cefrLevel": "A2",
+      "skill": "Grammar",
+      "topic": "Comparativos y descripciones",
+      "mode": "graded",
+      "kind": "fill-sentence",
+      "instruction": "Elige la opción correcta.",
+      "content": "The blue cable is ____.",
+      "options": [
+        "longest",
+        "longer than than",
+        "longer"
+      ],
+      "answer": "longer",
+      "acceptableAnswers": [
+        "longer"
+      ],
+      "explanation": "Usa -er con muchos adjetivos cortos, more con adjetivos largos y than para comparar.",
+      "grammarRule": "A + be + comparative + than + B",
+      "extraExamples": [
+        "The blue cable is longer."
+      ]
+    },
+    {
+      "id": "a2-new-Comparisons-4-order",
+      "cefrLevel": "A2",
+      "skill": "Writing",
+      "topic": "Comparativos y descripciones",
+      "mode": "graded",
+      "kind": "order-words",
+      "instruction": "Ordena la oración.",
+      "content": "El cable azul es más largo.",
+      "words": [
+        "cable",
+        "is",
+        "longer.",
+        "The",
+        "blue"
+      ],
+      "answer": "The blue cable is longer.",
+      "acceptableAnswers": [
+        "The blue cable is longer."
+      ],
+      "explanation": "Usa -er con muchos adjetivos cortos, more con adjetivos largos y than para comparar.",
+      "grammarRule": "A + be + comparative + than + B",
+      "extraExamples": [
+        "The blue cable is longer."
+      ]
+    },
+    {
+      "id": "a2-new-Comparisons-4-listen",
+      "cefrLevel": "A2",
+      "skill": "Listening",
+      "topic": "Comparativos y descripciones",
+      "mode": "graded",
+      "kind": "listen-type",
+      "instruction": "Escucha y escribe lo que oyes.",
+      "content": "Escribe la oración completa.",
+      "audioText": "The blue cable is longer.",
+      "answer": "The blue cable is longer.",
+      "acceptableAnswers": [
+        "The blue cable is longer."
+      ],
+      "explanation": "Compara con la transcripción.",
+      "extraExamples": [
+        "The blue cable is longer."
+      ]
+    },
+    {
+      "id": "a2-new-Comparisons-5",
+      "cefrLevel": "A2",
+      "skill": "Grammar",
+      "topic": "Comparativos y descripciones",
+      "mode": "graded",
+      "kind": "fill-sentence",
+      "instruction": "Elige la opción correcta.",
+      "content": "This test is ____ than the previous one.",
+      "options": [
+        "easiest",
+        "easyer",
+        "easier"
+      ],
+      "answer": "easier",
+      "acceptableAnswers": [
+        "easier"
+      ],
+      "explanation": "Usa -er con muchos adjetivos cortos, more con adjetivos largos y than para comparar.",
+      "grammarRule": "A + be + comparative + than + B",
+      "extraExamples": [
+        "This test is easier than the previous one."
+      ]
+    },
+    {
+      "id": "a2-new-Comparisons-6",
+      "cefrLevel": "A2",
+      "skill": "Grammar",
+      "topic": "Comparativos y descripciones",
+      "mode": "graded",
+      "kind": "fill-sentence",
+      "instruction": "Elige la opción correcta.",
+      "content": "The room is ____ today.",
+      "options": [
+        "quietly",
+        "quietest",
+        "quieter"
+      ],
+      "answer": "quieter",
+      "acceptableAnswers": [
+        "quieter"
+      ],
+      "explanation": "Usa -er con muchos adjetivos cortos, more con adjetivos largos y than para comparar.",
+      "grammarRule": "A + be + comparative + than + B",
+      "extraExamples": [
+        "The room is quieter today."
+      ]
+    },
+    {
+      "id": "a2-new-Comparisons-7",
+      "cefrLevel": "A2",
+      "skill": "Grammar",
+      "topic": "Comparativos y descripciones",
+      "mode": "graded",
+      "kind": "fill-sentence",
+      "instruction": "Elige la opción correcta.",
+      "content": "The second option is ____.",
+      "options": [
+        "expensiver",
+        "more expensive",
+        "most expensive than"
+      ],
+      "answer": "more expensive",
+      "acceptableAnswers": [
+        "more expensive"
+      ],
+      "explanation": "Usa -er con muchos adjetivos cortos, more con adjetivos largos y than para comparar.",
+      "grammarRule": "A + be + comparative + than + B",
+      "extraExamples": [
+        "The second option is more expensive."
+      ]
+    }
+  ],
+  "lessons": {
+    "a1-u1-l1": {
+      "id": "a1-u1-l1",
+      "level": "A1",
+      "title": "Presentaciones y Verbo To Be en el Trabajo",
+      "learnStage": {
+        "summary": "En inglés, el verbo \"To Be\" (ser/estar) cambia según la persona: I am, You/We/They are, He/She/It is. Nunca se omite el sujeto.",
+        "formula": "[Sujeto] + [am / is / are] + [Profesión o ubicación]"
+      },
+      "observeStage": [
+        {
+          "en": "I am Valeria, and I am a mechatronics engineer.",
+          "es": "Soy Valeria y soy ingeniera mecatrónica."
+        },
+        {
+          "en": "The multimeter is on the workbench.",
+          "es": "El multímetro está sobre la mesa de trabajo."
+        },
+        {
+          "en": "We are in the automation laboratory.",
+          "es": "Estamos en el laboratorio de automatización."
+        }
+      ],
+      "practiceIds": [
+        "ex-a1-tobe-1",
+        "ex-a1-prep-1"
+      ],
+      "applyIds": [
+        "ex-a1-order-1"
+      ],
+      "evaluateIds": [
+        "ex-a1-tobe-1",
+        "ex-a1-prep-1",
+        "ex-a1-order-1"
+      ]
+    },
+    "a2-u1-l1": {
+      "id": "a2-u1-l1",
+      "level": "A2",
+      "title": "Diagnóstico Técnico y Auxiliares Did vs. Does",
+      "learnStage": {
+        "summary": "Para preguntar sobre rutinas actuales usamos \"Do / Does\". Para preguntar sobre fallas o acciones ya ocurridas (yesterday, last night) usamos siempre \"Did\" y el verbo principal vuelve a su forma base sin -ed.",
+        "formula": "Rutina: Do/Does + sujeto + verbo base | Pasado: Did + sujeto + verbo base"
+      },
+      "observeStage": [
+        {
+          "en": "Does the PLC run a diagnostic check every morning?",
+          "es": "¿Ejecuta el PLC un diagnóstico cada mañana? (Rutina -> Does)"
+        },
+        {
+          "en": "Did the technician troubleshoot the sensor yesterday?",
+          "es": "¿Diagnosticó el técnico el sensor ayer? (Pasado -> Did + verbo base)"
+        },
+        {
+          "en": "Please find attached the technical report.",
+          "es": "Adjunto encontrará el reporte técnico."
+        }
+      ],
+      "practiceIds": [
+        "ex-a2-did-does-1",
+        "ex-a2-tech-vocab-1"
+      ],
+      "applyIds": [
+        "ex-a2-writing-email-1",
+        "ex-a2-listen-1"
+      ],
+      "evaluateIds": [
+        "ex-a2-did-does-2",
+        "ex-a2-tech-vocab-1",
+        "ex-a2-writing-email-1"
+      ]
+    },
+    "b1-u1-l1": {
+      "id": "b1-u1-l1",
+      "level": "B1",
+      "title": "Condicionales Reales y Voz Pasiva en Manuales",
+      "learnStage": {
+        "summary": "El First Conditional expresa consecuencias técnicas reales: \"If + Present Simple, will + verbo base\". La voz pasiva (are + participio) describe procesos estándar sin enfocarse en quién los ejecuta.",
+        "formula": "If + [Presente], [will + base] | [Objeto] + am/is/are + [Participio]"
+      },
+      "observeStage": [
+        {
+          "en": "If the air pressure drops below 5 bar, the actuator will stop.",
+          "es": "Si la presión baja de 5 bares, el actuador se detendrá."
+        },
+        {
+          "en": "All sensors are calibrated before installation.",
+          "es": "Todos los sensores se calibran antes de la instalación."
+        }
+      ],
+      "practiceIds": [
+        "ex-b1-cond-1"
+      ],
+      "applyIds": [
+        "ex-b1-passive-1"
+      ],
+      "evaluateIds": [
+        "ex-b1-cond-1",
+        "ex-b1-passive-1"
+      ]
+    },
+    "b2-u1-l1": {
+      "id": "b2-u1-l1",
+      "level": "B2",
+      "title": "Diplomacia con Proveedores y Síntesis Ejecutiva",
+      "learnStage": {
+        "summary": "En entornos internacionales B2, las solicitudes firmes se suavizan con modales (\"Could you provide...\") acompañados de cláusulas causales (\"as + impacto operativo\").",
+        "formula": "Could you + [verbo base]..., as + [cláusula de impacto]?"
+      },
+      "observeStage": [
+        {
+          "en": "Could you provide an updated tracking status, as this delay is impacting our assembly schedule?",
+          "es": "¿Podría proporcionarnos un estado actualizado de rastreo, ya que este retraso afecta nuestro cronograma?"
+        }
+      ],
+      "practiceIds": [
+        "ex-b2-diplomacy-1"
+      ],
+      "applyIds": [
+        "ex-b2-open-1"
+      ],
+      "evaluateIds": [
+        "ex-b2-diplomacy-1"
+      ]
+    },
+    "c1-u1-l1": {
+      "id": "c1-u1-l1",
+      "level": "C1",
+      "title": "Inversión Negativa para Presentaciones Ejecutivas",
+      "learnStage": {
+        "summary": "Para enfatizar resultados estratégicos en presentaciones de alto nivel, adverbios restrictivos como \"Not only\" o \"Rarely\" al inicio exigen invertir el auxiliar antes del sujeto.",
+        "formula": "Not only + [did/does/has] + [sujeto] + [verbo base], but [sujeto] also..."
+      },
+      "observeStage": [
+        {
+          "en": "Not only did the upgrade reduce costs, but it also boosted output.",
+          "es": "La actualización no solo redujo costos, sino que también impulsó la producción."
+        }
+      ],
+      "practiceIds": [
+        "ex-c1-inversion-1"
+      ],
+      "applyIds": [
+        "ex-c1-inversion-1"
+      ],
+      "evaluateIds": [
+        "ex-c1-inversion-1"
+      ]
+    },
+    "c2-u1-l1": {
+      "id": "c2-u1-l1",
+      "level": "C2",
+      "title": "Precisión Retórica y Colocaciones Especializadas",
+      "learnStage": {
+        "summary": "El dominio C2 requiere precisión léxica y regímenes preposicionales exactos, como \"be tantamount to + gerundio (-ing)\" para expresar equivalencia práctica inevitable.",
+        "formula": "[Sujeto] + is/are tantamount to + [verbo-ing / sustantivo]"
+      },
+      "observeStage": [
+        {
+          "en": "Neglecting thermal calibration is tantamount to inviting bearing failure.",
+          "es": "Descuidar la calibración térmica equivale en la práctica a provocar una falla en los rodamientos."
+        }
+      ],
+      "practiceIds": [
+        "ex-c2-nuance-1"
+      ],
+      "applyIds": [
+        "ex-c2-nuance-1"
+      ],
+      "evaluateIds": [
+        "ex-c2-nuance-1"
+      ]
+    },
+    "lesson-a2-Routines": {
+      "id": "lesson-a2-Routines",
+      "level": "A2",
+      "title": "Presente simple y continuo",
+      "learnStage": {
+        "summary": "Usa el presente simple para hábitos y el continuo para acciones en progreso.",
+        "formula": "Subject + verb(s) / Subject + am/is/are + verb-ing"
+      },
+      "observeStage": [
+        {
+          "en": "She checks the machine every morning.",
+          "es": "Ella revisa la máquina cada mañana."
+        },
+        {
+          "en": "I am working on a report right now.",
+          "es": "Estoy trabajando en un reporte ahora."
+        }
+      ],
+      "practiceIds": [
+        "a2-new-Routines-0",
+        "a2-new-Routines-1",
+        "a2-new-Routines-2",
+        "a2-new-Routines-0-order",
+        "a2-new-Routines-1-listen"
+      ],
+      "applyIds": [
+        "a2-new-Routines-3-order",
+        "a2-new-Routines-4-listen"
+      ],
+      "evaluateIds": [
+        "a2-new-Routines-5",
+        "a2-new-Routines-6"
+      ]
+    },
+    "lesson-a2-Past": {
+      "id": "lesson-a2-Past",
+      "level": "A2",
+      "title": "Pasado simple",
+      "learnStage": {
+        "summary": "Usa el pasado simple para hechos terminados; después de did, usa el verbo base.",
+        "formula": "Subject + past verb / Did + subject + base verb?"
+      },
+      "observeStage": [
+        {
+          "en": "We visited our family last weekend.",
+          "es": "Visitamos a nuestra familia el fin de semana pasado."
+        },
+        {
+          "en": "Did you see the error yesterday?",
+          "es": "¿Viste el error ayer?"
+        }
+      ],
+      "practiceIds": [
+        "a2-new-Past-0",
+        "a2-new-Past-1",
+        "a2-new-Past-2",
+        "a2-new-Past-0-order",
+        "a2-new-Past-1-listen"
+      ],
+      "applyIds": [
+        "a2-new-Past-3-order",
+        "a2-new-Past-4-listen"
+      ],
+      "evaluateIds": [
+        "a2-new-Past-5",
+        "a2-new-Past-6"
+      ]
+    },
+    "lesson-a2-Plans": {
+      "id": "lesson-a2-Plans",
+      "level": "A2",
+      "title": "Planes y futuro",
+      "learnStage": {
+        "summary": "Usa going to para planes e intenciones y will para decisiones espontáneas o predicciones.",
+        "formula": "Subject + be going to + verb / Subject + will + verb"
+      },
+      "observeStage": [
+        {
+          "en": "I am going to study tonight.",
+          "es": "Voy a estudiar esta noche."
+        },
+        {
+          "en": "We are going to visit my parents.",
+          "es": "Vamos a visitar a mis padres."
+        }
+      ],
+      "practiceIds": [
+        "a2-new-Plans-0",
+        "a2-new-Plans-1",
+        "a2-new-Plans-2",
+        "a2-new-Plans-0-order",
+        "a2-new-Plans-1-listen"
+      ],
+      "applyIds": [
+        "a2-new-Plans-3-order",
+        "a2-new-Plans-4-listen"
+      ],
+      "evaluateIds": [
+        "a2-new-Plans-5",
+        "a2-new-Plans-6"
+      ]
+    },
+    "lesson-a2-Modals": {
+      "id": "lesson-a2-Modals",
+      "level": "A2",
+      "title": "Modales y solicitudes",
+      "learnStage": {
+        "summary": "Después de can, could, should y must, usa el verbo base. El significado depende del contexto.",
+        "formula": "Subject + modal + base verb"
+      },
+      "observeStage": [
+        {
+          "en": "Could you open the window, please?",
+          "es": "¿Podrías abrir la ventana, por favor?"
+        },
+        {
+          "en": "You should rest after a long shift.",
+          "es": "Deberías descansar después de un turno largo."
+        }
+      ],
+      "practiceIds": [
+        "a2-new-Modals-0",
+        "a2-new-Modals-1",
+        "a2-new-Modals-2",
+        "a2-new-Modals-0-order",
+        "a2-new-Modals-1-listen"
+      ],
+      "applyIds": [
+        "a2-new-Modals-3-order",
+        "a2-new-Modals-4-listen"
+      ],
+      "evaluateIds": [
+        "a2-new-Modals-5",
+        "a2-new-Modals-6"
+      ]
+    },
+    "lesson-a2-Experiences": {
+      "id": "lesson-a2-Experiences",
+      "level": "A2",
+      "title": "Present perfect",
+      "learnStage": {
+        "summary": "Usa have/has + participio para experiencias y acciones relevantes en el presente, sin fecha pasada terminada.",
+        "formula": "Subject + have/has + past participle"
+      },
+      "observeStage": [
+        {
+          "en": "I have worked with SQL before.",
+          "es": "He trabajado con SQL antes."
+        },
+        {
+          "en": "She has never visited London.",
+          "es": "Ella nunca ha visitado Londres."
+        }
+      ],
+      "practiceIds": [
+        "a2-new-Experiences-0",
+        "a2-new-Experiences-1",
+        "a2-new-Experiences-2",
+        "a2-new-Experiences-0-order",
+        "a2-new-Experiences-1-listen"
+      ],
+      "applyIds": [
+        "a2-new-Experiences-3-order",
+        "a2-new-Experiences-4-listen"
+      ],
+      "evaluateIds": [
+        "a2-new-Experiences-5",
+        "a2-new-Experiences-6"
+      ]
+    },
+    "lesson-a2-Comparisons": {
+      "id": "lesson-a2-Comparisons",
+      "level": "A2",
+      "title": "Comparativos y descripciones",
+      "learnStage": {
+        "summary": "Usa -er con muchos adjetivos cortos, more con adjetivos largos y than para comparar.",
+        "formula": "A + be + comparative + than + B"
+      },
+      "observeStage": [
+        {
+          "en": "This box is heavier than that one.",
+          "es": "Esta caja es más pesada que aquella."
+        },
+        {
+          "en": "The new software is more reliable.",
+          "es": "El software nuevo es más confiable."
+        }
+      ],
+      "practiceIds": [
+        "a2-new-Comparisons-0",
+        "a2-new-Comparisons-1",
+        "a2-new-Comparisons-2",
+        "a2-new-Comparisons-0-order",
+        "a2-new-Comparisons-1-listen"
+      ],
+      "applyIds": [
+        "a2-new-Comparisons-3-order",
+        "a2-new-Comparisons-4-listen"
+      ],
+      "evaluateIds": [
+        "a2-new-Comparisons-5",
+        "a2-new-Comparisons-6"
+      ]
+    }
+  },
+  "path": {
+    "A1": [
+      {
+        "unitId": "a1-u1",
+        "title": "Unidad A1.1: Primeros Pasos y Entorno Técnico",
+        "topic": "Identidad, verbo To Be y ubicación de herramientas",
+        "stations": [
+          {
+            "id": "st-a1-1",
+            "type": "Lección 5 Etapas",
+            "title": "Presentaciones y Verbo To Be",
+            "lessonId": "a1-u1-l1"
+          },
+          {
+            "id": "st-a1-2",
+            "type": "Evaluación A1",
+            "title": "Evaluación de Unidad A1",
+            "exerciseIds": [
+              "ex-a1-tobe-1",
+              "ex-a1-prep-1",
+              "ex-a1-order-1"
+            ]
+          }
+        ]
+      }
+    ],
+    "A2": [
+      {
+        "unitId": "a2-u1",
+        "title": "Unidad A2.1: Diagnóstico en Planta y Correos",
+        "topic": "Auxiliares Did vs Does, vocabulario PLC y reportes",
+        "stations": [
+          {
+            "id": "st-a2-1",
+            "type": "Lección 5 Etapas",
+            "title": "Did vs Does y Diagnóstico PLC",
+            "lessonId": "a2-u1-l1"
+          },
+          {
+            "id": "st-a2-2",
+            "type": "Evaluación A2",
+            "title": "Evaluación de Unidad A2",
+            "exerciseIds": [
+              "ex-a2-did-does-1",
+              "ex-a2-did-does-2",
+              "ex-a2-tech-vocab-1",
+              "ex-a2-writing-email-1"
+            ]
+          }
+        ]
+      },
+      {
+        "unitId": "unit-Routines",
+        "title": "Presente simple y continuo",
+        "topic": "Usa el presente simple para hábitos y el continuo para acciones en progreso.",
+        "stations": [
+          {
+            "id": "station-a2-Routines",
+            "type": "Lección",
+            "title": "Presente simple y continuo",
+            "lessonId": "lesson-a2-Routines"
+          },
+          {
+            "id": "station-a2-Routines-check",
+            "type": "Evaluación",
+            "title": "Comprobación final",
+            "exerciseIds": [
+              "a2-new-Routines-7"
+            ]
+          }
+        ]
+      },
+      {
+        "unitId": "unit-Past",
+        "title": "Pasado simple",
+        "topic": "Usa el pasado simple para hechos terminados; después de did, usa el verbo base.",
+        "stations": [
+          {
+            "id": "station-a2-Past",
+            "type": "Lección",
+            "title": "Pasado simple",
+            "lessonId": "lesson-a2-Past"
+          },
+          {
+            "id": "station-a2-Past-check",
+            "type": "Evaluación",
+            "title": "Comprobación final",
+            "exerciseIds": [
+              "a2-new-Past-7"
+            ]
+          }
+        ]
+      },
+      {
+        "unitId": "unit-Plans",
+        "title": "Planes y futuro",
+        "topic": "Usa going to para planes e intenciones y will para decisiones espontáneas o predicciones.",
+        "stations": [
+          {
+            "id": "station-a2-Plans",
+            "type": "Lección",
+            "title": "Planes y futuro",
+            "lessonId": "lesson-a2-Plans"
+          },
+          {
+            "id": "station-a2-Plans-check",
+            "type": "Evaluación",
+            "title": "Comprobación final",
+            "exerciseIds": [
+              "a2-new-Plans-7"
+            ]
+          }
+        ]
+      },
+      {
+        "unitId": "unit-Modals",
+        "title": "Modales y solicitudes",
+        "topic": "Después de can, could, should y must, usa el verbo base. El significado depende del contexto.",
+        "stations": [
+          {
+            "id": "station-a2-Modals",
+            "type": "Lección",
+            "title": "Modales y solicitudes",
+            "lessonId": "lesson-a2-Modals"
+          },
+          {
+            "id": "station-a2-Modals-check",
+            "type": "Evaluación",
+            "title": "Comprobación final",
+            "exerciseIds": [
+              "a2-new-Modals-7"
+            ]
+          }
+        ]
+      },
+      {
+        "unitId": "unit-Experiences",
+        "title": "Present perfect",
+        "topic": "Usa have/has + participio para experiencias y acciones relevantes en el presente, sin fecha pasada terminada.",
+        "stations": [
+          {
+            "id": "station-a2-Experiences",
+            "type": "Lección",
+            "title": "Present perfect",
+            "lessonId": "lesson-a2-Experiences"
+          },
+          {
+            "id": "station-a2-Experiences-check",
+            "type": "Evaluación",
+            "title": "Comprobación final",
+            "exerciseIds": [
+              "a2-new-Experiences-7"
+            ]
+          }
+        ]
+      },
+      {
+        "unitId": "unit-Comparisons",
+        "title": "Comparativos y descripciones",
+        "topic": "Usa -er con muchos adjetivos cortos, more con adjetivos largos y than para comparar.",
+        "stations": [
+          {
+            "id": "station-a2-Comparisons",
+            "type": "Lección",
+            "title": "Comparativos y descripciones",
+            "lessonId": "lesson-a2-Comparisons"
+          },
+          {
+            "id": "station-a2-Comparisons-check",
+            "type": "Evaluación",
+            "title": "Comprobación final",
+            "exerciseIds": [
+              "a2-new-Comparisons-7"
+            ]
+          }
+        ]
+      }
+    ],
+    "B1": [
+      {
+        "unitId": "b1-u1",
+        "title": "Unidad B1.1: Causa-Efecto y Manuales Técnicos",
+        "topic": "First Conditional y Voz Pasiva",
+        "stations": [
+          {
+            "id": "st-b1-1",
+            "type": "Lección 5 Etapas",
+            "title": "Condicionales y Voz Pasiva",
+            "lessonId": "b1-u1-l1"
+          },
+          {
+            "id": "st-b1-2",
+            "type": "Evaluación B1",
+            "title": "Evaluación de Unidad B1",
+            "exerciseIds": [
+              "ex-b1-cond-1",
+              "ex-b1-passive-1"
+            ]
+          }
+        ]
+      }
+    ],
+    "B2": [
+      {
+        "unitId": "b2-u1",
+        "title": "Unidad B2.1: Negociación con Proveedores",
+        "topic": "Diplomacia ejecutiva y propuestas de mejora",
+        "stations": [
+          {
+            "id": "st-b2-1",
+            "type": "Lección 5 Etapas",
+            "title": "Diplomacia y Síntesis B2",
+            "lessonId": "b2-u1-l1"
+          },
+          {
+            "id": "st-b2-2",
+            "type": "Evaluación B2",
+            "title": "Evaluación de Unidad B2",
+            "exerciseIds": [
+              "ex-b2-diplomacy-1"
+            ]
+          }
+        ]
+      }
+    ],
+    "C1": [
+      {
+        "unitId": "c1-u1",
+        "title": "Unidad C1.1: Retórica Ejecutiva y Énfasis Formal",
+        "topic": "Inversión negativa en presentaciones estratégicas",
+        "stations": [
+          {
+            "id": "st-c1-1",
+            "type": "Lección 5 Etapas",
+            "title": "Inversión Formal C1",
+            "lessonId": "c1-u1-l1"
+          },
+          {
+            "id": "st-c1-2",
+            "type": "Evaluación C1",
+            "title": "Evaluación de Unidad C1",
+            "exerciseIds": [
+              "ex-c1-inversion-1"
+            ]
+          }
+        ]
+      }
+    ],
+    "C2": [
+      {
+        "unitId": "c2-u1",
+        "title": "Unidad C2.1: Precisión Idiomática Avanzada",
+        "topic": "Colocaciones cultas y matices técnicos",
+        "stations": [
+          {
+            "id": "st-c2-1",
+            "type": "Lección 5 Etapas",
+            "title": "Matices Idiomáticos C2",
+            "lessonId": "c2-u1-l1"
+          },
+          {
+            "id": "st-c2-2",
+            "type": "Evaluación C2",
+            "title": "Evaluación de Unidad C2",
+            "exerciseIds": [
+              "ex-c2-nuance-1"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "conversations": [
+    {
+      "id": "conv-interview",
+      "category": "Entrevistas laborales",
+      "title": "Entrevista Técnica: Automatización",
+      "role": "Technical Hiring Manager",
+      "level": "A2–B1",
+      "turns": [
+        {
+          "aiPrompt": "Welcome! Thanks for joining today. Could you briefly tell me about your background in mechatronics or automation?",
+          "hints": [
+            "I am a mechatronics engineer...",
+            "I have experience with PLCs and sensors...",
+            "Currently, I work on..."
+          ],
+          "sampleAnswer": "Thank you for having me. I am a mechatronics engineer with hands-on experience troubleshooting Siemens PLCs and maintaining automated assembly lines."
+        },
+        {
+          "aiPrompt": "Interesting! Following up on your PLC experience: what was the most challenging sensor or actuator fault you diagnosed recently?",
+          "hints": [
+            "Last month, an optical sensor failed...",
+            "I checked the 24V power supply and...",
+            "As a result, downtime decreased..."
+          ],
+          "sampleAnswer": "Recently, an optical sensor on Line 4 caused false stops. I inspected the 24V supply, replaced a damaged shielded cable, and restored normal operation."
+        },
+        {
+          "aiPrompt": "And how do you document those root causes so the next shift can prevent them?",
+          "hints": [
+            "I always log the error code...",
+            "I update the maintenance checklist...",
+            "I send a concise summary to..."
+          ],
+          "sampleAnswer": "I always log the fault timestamp in our maintenance system and share a concise summary with the incoming shift supervisor."
+        }
+      ]
+    },
+    {
+      "id": "conv-fault",
+      "category": "Reportes de fallas industriales",
+      "title": "Falla en Celda Robótica (Línea 4)",
+      "role": "Plant Shift Supervisor",
+      "level": "A2",
+      "turns": [
+        {
+          "aiPrompt": "Line 4 just triggered an emergency stop alarm. What is happening at Station 3 right now?",
+          "hints": [
+            "The pneumatic actuator is...",
+            "We have a fault code on the HMI...",
+            "The conveyor stopped because..."
+          ],
+          "sampleAnswer": "Station 3 stopped because the pneumatic actuator is stalling mid-stroke, and the HMI shows a low air pressure warning."
+        },
+        {
+          "aiPrompt": "Got it. Before you open the valve manifold, did you already apply lockout-tagout and check the main pressure gauge?",
+          "hints": [
+            "Yes, I locked out the energy source...",
+            "The main gauge reads...",
+            "Next, I will replace..."
+          ],
+          "sampleAnswer": "Yes, lockout-tagout is applied. The main gauge reads 3.5 bar instead of 6 bar, so I am inspecting the regulator now."
+        }
+      ]
+    },
+    {
+      "id": "conv-meeting",
+      "category": "Reuniones",
+      "title": "Reunión Semanal de Proyecto",
+      "role": "Project Lead",
+      "level": "A2–B1",
+      "turns": [
+        {
+          "aiPrompt": "Good morning everyone. Let’s get the ball rolling. How is your team progressing on the sensor upgrade?",
+          "hints": [
+            "We are on schedule with...",
+            "We completed the installation...",
+            "Our next milestone is..."
+          ],
+          "sampleAnswer": "Good morning. We are on schedule—we finished installing the proximity sensors yesterday, and today we start calibration tests."
+        },
+        {
+          "aiPrompt": "Follow-up question: if calibration takes longer than expected, do we have a backup plan before Friday’s deadline?",
+          "hints": [
+            "If calibration takes longer, we will...",
+            "We already assigned two technicians to...",
+            "No major blockers, however..."
+          ],
+          "sampleAnswer": "If calibration takes longer, we have scheduled an extra two-hour window on Thursday afternoon with two technicians."
+        }
+      ]
+    }
+  ]
+}
